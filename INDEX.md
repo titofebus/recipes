@@ -9,3 +9,4 @@
 | Cranberry-Glazed Meatballs with Mashed Potatoes & Roasted Carrots | 30 min | Ground beef | potatoes, sour cream, panko, garlic powder, chicken stock concentrate | Verified Dec 28, 2026 |
 | White Cheddar Crunch Burgers | 30 min | Ground beef | potatoes, onion, white cheddar | Verified Dec 28, 2026 |
 | Pepperoni & Caramelized Onion Pitza Bar | 25 min | Pepperoni | marinara, mozzarella, onion, carrot, garlic powder | Verified Dec 28, 2026 |
+| Firehouse Cheeseburgers | 35 min | Ground beef | potatoes, potato buns, sour cream, garlic powder, hot sauce, crispy fried onions, ranch dressing | Verified Dec 28, 2026 |

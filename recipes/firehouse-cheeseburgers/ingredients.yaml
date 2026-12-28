@@ -1,0 +1,67 @@
+recipe: firehouse-cheeseburgers
+title: "Firehouse Cheeseburgers with Fried Onions, Garlic Potato Wedges & Creamy Ranch Sauce"
+servings_default: 2
+time_minutes: 35
+calories_per_serving: 1010
+protein_g_per_serving: 41
+ingredients:
+  - name: ground beef
+    amount_2p: 10
+    unit: oz
+    category: protein
+    perishable: true
+  - name: potatoes
+    amount_2p: 12
+    unit: oz
+    category: produce
+    perishable: true
+  - name: potato buns
+    amount_2p: 2
+    unit: count
+    category: bakery
+    perishable: true
+  - name: Monterey Jack cheese
+    amount_2p: 0.25
+    unit: cup
+    category: dairy
+    perishable: true
+  - name: sour cream
+    amount_2p: 1.5
+    unit: tbsp
+    category: dairy
+    perishable: true
+  - name: crispy fried onions
+    amount_2p: 1
+    unit: count_as_printed_on_card
+    category: pantry
+    perishable: false
+  - name: buttermilk ranch dressing
+    amount_2p: 1.5
+    unit: oz
+    category: pantry
+    perishable: false
+  - name: Frank's Seasoning Blend
+    amount_2p: 0.25
+    unit: oz
+    category: pantry
+    perishable: false
+  - name: garlic powder
+    amount_2p: 1
+    unit: tsp
+    amount_4p_as_printed: "1 tsp"
+    category: pantry
+    perishable: false
+  - name: hot sauce
+    amount_2p: 1
+    unit: tsp
+    category: pantry
+    perishable: false
+pantry:
+  - cooking oil
+  - black pepper
+  - kosher salt
+allergens:
+  - milk
+  - wheat
+  - soy
+  - eggs
