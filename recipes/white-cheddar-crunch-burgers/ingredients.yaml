@@ -1,0 +1,49 @@
+recipe: white-cheddar-crunch-burgers
+title: "White Cheddar Crunch Burgers with Griddled Onion, Roasted Potato Wedges & Smoky Mustard"
+servings_default: 2
+time_minutes: 30
+calories_per_serving: 980
+protein_g_per_serving: 43
+ingredients:
+  - name: ground beef
+    amount_2p: 10
+    unit: oz
+    category: protein
+    perishable: true
+  - name: potatoes
+    amount_2p: 12
+    unit: oz
+    category: produce
+    perishable: true
+  - name: onion
+    amount_2p: 1
+    unit: count
+    category: produce
+    perishable: true
+  - name: brioche buns
+    amount_2p: 2
+    unit: count
+    category: bakery
+    perishable: true
+  - name: white cheddar cheese
+    amount_2p: 0.5
+    unit: cup
+    category: dairy
+    perishable: true
+  - name: crispy fried onions
+    amount_2p: 1
+    unit: count_as_printed_on_card
+    category: pantry
+    perishable: false
+  - name: smoky mustard
+    amount_2p: 2
+    unit: oz
+    category: pantry
+    perishable: false
+pantry:
+  - black pepper
+  - cooking oil
+  - kosher salt
+allergens:
+  - wheat
+  - milk
