@@ -6,7 +6,7 @@ ingredients:
   - name: ground beef
     canonical: ground beef
     amount: null
-    note: lean; Kianna said "98% with 7% something like that"; Benny's read is 93% lean / 7% fat, confirmation pending
+    note: 93% lean / 7% fat; Kianna said "98% with 7% something like that", confirmed as 93/7 through Benny, Dec 28, 2026
   - name: taco seasoning
     canonical: taco seasoning
     amount: null
