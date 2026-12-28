@@ -1,0 +1,35 @@
+recipe: Arroz Griego (Kianna)
+source: Kianna, Spanish text via Benny, Dec 28, 2026 (no photo original)
+servings: null
+ingredients:
+  - name: bacon
+    canonical: bacon
+    amount: 1 pqte
+    note: 1 package, as written
+  - name: beef consomme
+    canonical: beef consomme
+    amount: 3 potes
+    note: 3 cans, as written
+  - name: french onion
+    canonical: french onion soup
+    amount: 3 potes
+    note: 3 cans, as written
+  - name: Cebolla pequena white
+    canonical: onion
+    amount: 1
+    note: 1 small white onion, as written
+  - name: pimiento verde el largo cubanelle
+    canonical: green pepper
+    amount: 1
+    note: 1 long green cubanelle pepper, as written
+  - name: cubito de res
+    canonical: beef bouillon cube
+    amount: 1
+directions_only_ingredients:
+  - name: arroz
+    canonical: rice
+    amount: null
+    note: Named only in the final step ("Echar el arroz"). No amount is stated anywhere; do not guess it.
+flags:
+  - Rice quantity is not stated in the original. Flagged, not invented.
+  - No servings, times, or temperatures in the original.

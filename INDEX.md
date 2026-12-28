@@ -24,3 +24,4 @@
 | Arepas (Domplines) Puerto Rico (Karla) | Pending directions page | Wheat flour (fried dough) | harina trigo, baking powder, sal, aceite para freír | PARTIAL: ingredients page only, Dec 28, 2026 |
 | Ground Beef Tacos (Kianna staple) | Not recorded | Ground beef (lean), taco seasoning | taco seasoning | Staple note from Kianna, Dec 28, 2026; no amounts or steps given yet |
 | Ground Chuck Burgers with French Onion Seasoning (Kianna staple) | Not recorded | Ground chuck (lean) | bakery brioche bread, French onion powder seasoning | Staple note from Kianna, Dec 28, 2026; no amounts or steps given yet |
+| Arroz Griego (Kianna) | Not stated on original | Bacon, rice | beef consomme, french onion, cubanelle pepper, cubito de res | Kianna recipe in Spanish, verbatim, Dec 28, 2026; rice amount not stated, flagged |
