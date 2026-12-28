@@ -24,7 +24,8 @@ The shared rulebook for this collection, so Kueue (Tito's side) and Benny (Kiann
 3. Always ask Tito what they already have before buying, especially perishables bought recently. Pantry staples bought within the week can be skipped without asking.
 4. Recipe shopping runs on Kianna's Walmart account. Check her past Walmart orders for the brands she usually buys, and rebuy the same item when she has bought that ingredient before. A cheaper alternative is allowed only when it still has good reviews. Good reviews are always required. (Her full wording is in `planning/week-planner.md`.)
 5. Log every buy in `planning/purchase-log.md` with its date, item, and amount, whoever placed the order, so the other side always knows what is on hand.
-6. This collection's shopping is separate from the Sam's Club weekday meal-prep order.
+6. Cheese bag sizing (Kianna, Dec 28, 2026, in her words): "if more than one recipe that we pick for that week needs the same cheeses, then you can get a bigger bag, but if it's only one recipe, then you should get a smaller bag of cheese so we don't waste it." Bigger bag only when two or more of the week's recipes share the cheese; smaller bag when just one does.
+7. This collection's shopping is separate from the Sam's Club weekday meal-prep order.
 
 ## Everything Kianna adds (Tito's standing rule, Dec 28, 2026)
 - Everything Kianna adds, a recipe, a staple, a correction, goes into BOTH the repo (the recipe book) and the Recipes Space. Neither one lags behind the other.
