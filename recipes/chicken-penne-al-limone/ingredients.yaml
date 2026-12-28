@@ -1,0 +1,59 @@
+recipe: chicken-penne-al-limone
+title: "Chicken Penne al Limone with Zucchini, Toasted Garlic & Fresh Parsley"
+servings_default: 2
+time_minutes: 20
+calories_per_serving: 860
+protein_g_per_serving: 47
+ingredients:
+  - name: chopped chicken breast
+    amount_2p: 10
+    unit: oz
+    category: protein
+    perishable: true
+  - name: penne pasta
+    amount_2p: 6
+    unit: oz
+    category: pasta
+    perishable: false
+  - name: zucchini
+    amount_2p: 1
+    unit: count
+    category: produce
+    perishable: true
+  - name: lemon
+    amount_2p: 1
+    unit: count
+    amount_4p_as_printed: "1"
+    category: produce
+    perishable: true
+  - name: Parmesan cheese
+    amount_2p: 3
+    unit: tbsp
+    category: dairy
+    perishable: true
+  - name: parsley
+    amount_2p: 0.25
+    unit: oz
+    amount_4p_as_printed: "0.25 oz"
+    category: produce
+    perishable: true
+  - name: garlic
+    amount_2p: 1
+    unit: clove
+    category: produce
+    perishable: true
+  - name: cream sauce base
+    amount_2p: 4
+    unit: oz
+    category: hellofresh_prepared
+    perishable: true
+    shopping_note: "HelloFresh prepared base, needs a store equivalent when shopping"
+pantry:
+  - olive oil
+  - cooking oil
+  - butter
+  - black pepper
+  - kosher salt
+allergens:
+  - milk
+  - wheat
