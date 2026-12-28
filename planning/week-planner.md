@@ -21,6 +21,10 @@ In her words: "he can look through my past orders to see the type of ingredients
 
 Her words: "if more than one recipe that we pick for that week needs the same cheeses, then you can get a bigger bag, but if it's only one recipe, then you should get a smaller bag of cheese so we don't waste it." Bigger bag only when two or more of the week's recipes share the cheese; smaller bag when just one does. Tito's refinement (Dec 28, 2026): if the small bag is enough for both recipes, get the small one; never buy the big bag when the small one covers the week's need.
 
+## Sam's Club as a second source (Tito, Dec 28, 2026)
+
+The household also has Sam's Club. Bulk sizes usually fight the small-portion goal, so Walmart stays the default for recipe shopping, but check Sam's Club when an item might win there anyway (things used constantly, or that freeze well). Never buy bulk just because the unit price is lower if the extra will go to waste.
+
 ## How Kueue picks a week
 1. Pick 3 recipes that share perishables (same herb, citrus, dairy, veg, or protein family). See `planning/ingredient-similarity.md` for the clusters.
 2. Build one combined shopping list, merging quantities.
