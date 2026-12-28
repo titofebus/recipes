@@ -11,12 +11,12 @@ On the beef, her add-on: "Oh, and make sure it's like 98% with 7% something like
 ## Ingredients (as stated)
 
 - Ground beef, 93% lean / 7% fat
-- Taco seasoning (mixed with milk, per Benny; brand still to confirm, milk amount not given)
+- Taco seasoning, McCormick (her words: "I'm pretty sure it's McCormick brand for that seasoning"), mixed with milk (per Benny; milk amount not given)
 - Mission Carb Balance flour tortillas
 
 Kianna's words mention tacos made with the ground beef and taco seasoning "and stuff"; no toppings, amounts, or servings were specified, so none are listed.
 
-Update (Kianna, Dec 28, 2026), in her words: "I get the Mission Carb Balance flour tortillas." The tortillas are Mission Carb Balance flour tortillas. Benny adds that the taco seasoning is mixed with milk; the seasoning brand is still to confirm, and no milk amount was given.
+Update (Kianna, Dec 28, 2026), in her words: "I get the Mission Carb Balance flour tortillas." The tortillas are Mission Carb Balance flour tortillas. Benny adds that the taco seasoning is mixed with milk; no milk amount was given. The seasoning brand, from Kianna later the same day, in her words: "I'm pretty sure it's McCormick brand for that seasoning." Recorded with her "pretty sure" qualifier, not as certain.
 
 ## Steps
 

@@ -10,7 +10,7 @@ ingredients:
   - name: taco seasoning
     canonical: taco seasoning
     amount: null
-    note: "Mixed with milk, per Benny, Dec 28, 2026; brand still to confirm"
+    note: "Mixed with milk, per Benny, Dec 28, 2026. Brand per Kianna, same day, in her words: 'I'm pretty sure it's McCormick brand for that seasoning' (recorded with her qualifier)"
   - name: milk
     canonical: milk
     amount: null
@@ -20,4 +20,4 @@ ingredients:
     amount: null
     note: 'Added by Kianna, Dec 28, 2026, in her words: "I get the Mission Carb Balance flour tortillas"' 
 notes:
-  - Only ingredients Kianna named are listed. No amounts, tortillas, toppings, times, or steps were given, so none are recorded.
+  - Only ingredients Kianna named are listed. No amounts, toppings, times, or steps were given, so none are recorded.
