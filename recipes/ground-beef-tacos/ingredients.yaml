@@ -10,5 +10,14 @@ ingredients:
   - name: taco seasoning
     canonical: taco seasoning
     amount: null
+    note: "Mixed with milk, per Benny, Dec 28, 2026; brand still to confirm"
+  - name: milk
+    canonical: milk
+    amount: null
+    note: Mixed with the taco seasoning, per Benny; amount not given
+  - name: Mission Carb Balance flour tortillas
+    canonical: tortillas
+    amount: null
+    note: 'Added by Kianna, Dec 28, 2026, in her words: "I get the Mission Carb Balance flour tortillas"' 
 notes:
   - Only ingredients Kianna named are listed. No amounts, tortillas, toppings, times, or steps were given, so none are recorded.

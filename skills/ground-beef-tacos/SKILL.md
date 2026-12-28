@@ -8,7 +8,7 @@ description: Ground Beef Tacos, Kianna's household staple. Use when Tito or Kian
 Source of truth: `recipes/ground-beef-tacos/recipe.md` and `ingredients.yaml` in the titofebus/recipes repo.
 
 ## Facts
-- This is a staple note from Kianna (Dec 28, 2026), not a written recipe card. Only what she stated is recorded: ground beef plus taco seasoning.
+- This is a staple note from Kianna (Dec 28, 2026), not a written recipe card. Recorded from her statements: ground beef, taco seasoning (mixed with milk, per Benny; brand still to confirm), and Mission Carb Balance flour tortillas, in her words: "I get the Mission Carb Balance flour tortillas."
 - The beef is 93% lean / 7% fat. Kianna first said "98% with 7% something like that", then confirmed in her words: "Yes, 93/7 is right" (Dec 28, 2026).
 - No amounts, servings, times, or steps exist yet. Never invent them; ask Kianna or Tito.
 

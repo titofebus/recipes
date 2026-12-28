@@ -11,9 +11,12 @@ On the beef, her add-on: "Oh, and make sure it's like 98% with 7% something like
 ## Ingredients (as stated)
 
 - Ground beef, 93% lean / 7% fat
-- Taco seasoning
+- Taco seasoning (mixed with milk, per Benny; brand still to confirm, milk amount not given)
+- Mission Carb Balance flour tortillas
 
-Kianna's words mention tacos made with the ground beef and taco seasoning "and stuff"; no tortillas, toppings, amounts, or servings were specified, so none are listed.
+Kianna's words mention tacos made with the ground beef and taco seasoning "and stuff"; no toppings, amounts, or servings were specified, so none are listed.
+
+Update (Kianna, Dec 28, 2026), in her words: "I get the Mission Carb Balance flour tortillas." The tortillas are Mission Carb Balance flour tortillas. Benny adds that the taco seasoning is mixed with milk; the seasoning brand is still to confirm, and no milk amount was given.
 
 ## Steps
 
