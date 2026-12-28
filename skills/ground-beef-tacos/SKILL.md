@@ -8,7 +8,7 @@ description: Ground Beef Tacos, Kianna's household staple. Use when Tito or Kian
 Source of truth: `recipes/ground-beef-tacos/recipe.md` and `ingredients.yaml` in the titofebus/recipes repo.
 
 ## Facts
-- This is a staple note from Kianna (Dec 28, 2026), not a written recipe card. Recorded from her statements: ground beef, taco seasoning, McCormick per Kianna with her qualifier ("I'm pretty sure it's McCormick brand for that seasoning"), mixed with milk (per Benny), and Mission Carb Balance flour tortillas, in her words: "I get the Mission Carb Balance flour tortillas."
+- This is a staple note from Kianna (Dec 28, 2026), not a written recipe card. Recorded from her statements: ground beef, taco seasoning, McCormick per Kianna with her qualifier ("I'm pretty sure it's McCormick brand for that seasoning"), mixed with milk (per Benny), Mission Carb Balance flour tortillas ("I get the Mission Carb Balance flour tortillas"), and a bag of fiesta cheese ("it's usually a bag of like fiesta cheese").
 - The beef is 93% lean / 7% fat. Kianna first said "98% with 7% something like that", then confirmed in her words: "Yes, 93/7 is right" (Dec 28, 2026).
 - No amounts, servings, times, or steps exist yet. Never invent them; ask Kianna or Tito.
 

@@ -19,5 +19,9 @@ ingredients:
     canonical: tortillas
     amount: null
     note: 'Added by Kianna, Dec 28, 2026, in her words: "I get the Mission Carb Balance flour tortillas"' 
+  - name: fiesta cheese
+    canonical: mexican cheese blend
+    amount: 1 bag
+    note: "Added by Kianna, Dec 28, 2026, in her words: 'Oh, and for the cheese on those things, it's usually a bag of like fiesta cheese.'"
 notes:
   - Only ingredients Kianna named are listed. No amounts, toppings, times, or steps were given, so none are recorded.

@@ -13,6 +13,7 @@ On the beef, her add-on: "Oh, and make sure it's like 98% with 7% something like
 - Ground beef, 93% lean / 7% fat
 - Taco seasoning, McCormick (her words: "I'm pretty sure it's McCormick brand for that seasoning"), mixed with milk (per Benny; milk amount not given)
 - Mission Carb Balance flour tortillas
+- Fiesta cheese, a bag (her words: "Oh, and for the cheese on those things, it's usually a bag of like fiesta cheese.")
 
 Kianna's words mention tacos made with the ground beef and taco seasoning "and stuff"; no toppings, amounts, or servings were specified, so none are listed.
 
