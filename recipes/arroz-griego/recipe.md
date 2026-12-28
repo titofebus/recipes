@@ -2,7 +2,7 @@
 
 Source: Kianna's recipe, sent in Spanish through Benny, Dec 28, 2026. Transcribed verbatim below, including her spellings. No photo original exists for this one; the text she sent is the source. A literal English translation follows for cook-along use only.
 
-Flag: the amount of rice is never stated, in the ingredients or the steps. It is not guessed here. The rice appears only in the last step ("Echar el arroz"), so it is also listed as a directions-only ingredient in ingredients.yaml. No servings, times, or temperatures are given.
+Rice update (Kianna, Dec 28, 2026, after the original was filed): in her words, "i usually use like 2-3 cups of long grain rice walmart brand." So the rice is 2 to 3 cups of long grain rice, Walmart brand (Great Value). Her original text still never states it, and the original below is unchanged; this amount is her later addition, recorded as such. No servings, times, or temperatures are given in the original.
 
 ## Original (verbatim)
 

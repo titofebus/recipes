@@ -25,11 +25,9 @@ ingredients:
   - name: cubito de res
     canonical: beef bouillon cube
     amount: 1
-directions_only_ingredients:
   - name: arroz
     canonical: rice
-    amount: null
-    note: Named only in the final step ("Echar el arroz"). No amount is stated anywhere; do not guess it.
+    amount: 2-3 cups
+    note: 'Long grain rice, Walmart brand (Great Value). Not in the original text, which names rice only in the final step; amount added by Kianna on Dec 28, 2026, in her words: "i usually use like 2-3 cups of long grain rice walmart brand"'
 flags:
-  - Rice quantity is not stated in the original. Flagged, not invented.
   - No servings, times, or temperatures in the original.

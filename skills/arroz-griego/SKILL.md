@@ -9,7 +9,7 @@ Source of truth: `recipes/arroz-griego/recipe.md` and `ingredients.yaml` in the 
 
 ## Facts
 - Ingredients as written: 1 package bacon, 3 cans beef consomme, 3 cans french onion, 1 small white onion, 1 long green cubanelle pepper, 1 beef bouillon cube, plus rice in the final step.
-- The rice amount is NOT stated anywhere. Never guess it; ask Kianna or Tito before cooking or shopping for it.
+- Rice: 2 to 3 cups of long grain rice, Walmart brand (Great Value). The original text never states an amount; Kianna added it on Dec 28, 2026 in her words: "i usually use like 2-3 cups of long grain rice walmart brand."
 - Method as written: dice pepper and onion very small; fry the bacon first but not crunchy; add pepper and onion and saute until soft; add the bouillon cube and let it dissolve; add all the cans, bring to a boil; add the rice.
 - No servings, times, or temperatures exist. Do not invent them.
 
