@@ -1,0 +1,38 @@
+recipe: arepas-domplines-puerto-rico
+title: "Arepas (Domplines) Puerto Rico"
+source: "Karla, Kianna's mother, handwritten original"
+status: "PARTIAL, ingredients page only, directions page not yet received"
+ingredients:
+  - name: harina trigo (wheat flour)
+    amount: 3
+    unit: cups
+    category: pantry
+    perishable: false
+  - name: baking powder
+    amount: 1
+    unit: "cda (as written; normally cucharada, tablespoon)"
+    category: pantry
+    perishable: false
+  - name: sal (salt)
+    amount: 2
+    unit: cucharadita (teaspoons)
+    category: pantry
+    perishable: false
+  - name: agua tibia (warm water)
+    amount: null
+    unit: null
+    note: "No amount written on the original"
+    category: pantry
+    perishable: false
+  - name: harina adicional para la masa (additional flour for the dough)
+    amount: null
+    unit: null
+    note: "No amount written on the original"
+    category: pantry
+    perishable: false
+  - name: aceite para freír (oil for frying)
+    amount: null
+    unit: null
+    note: "No amount written on the original"
+    category: pantry
+    perishable: false
