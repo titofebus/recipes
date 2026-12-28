@@ -2,12 +2,24 @@
 
 Source: Kianna's recipe, sent through Benny, Dec 28, 2026. Transcribed verbatim below. No photo original exists for this one; the text she sent is the source.
 
-Flags, all left exactly as she gave them, nothing invented:
+Flags from the original, left exactly as she gave them, nothing invented:
 - Sausage type is not stated (just "2 Packages of Sausage").
 - Whipping cream has no unit ("1/2 Whipping Cream").
 - Pasta is "a box of pasta": type and box size not stated.
 - Seasoned Salt has no amount.
 - The original is an ingredient list with two actions inside it ("Sauté 1/2 onion", "Add a box of pasta"). There are no numbered steps, servings, or times, so none are recorded.
+
+## Her usuals (from her Walmart history, at her direction)
+
+Kianna's follow-up, in her words: "you can check on my history purchase and youll see which ones i get." Benny read her Walmart purchase history and reports these as her usuals for this recipe:
+- Sausage: Hillshire Farm Smoked Sausage Rope, 14 oz (bought 3 times)
+- Pasta: Great Value Bowties, 12 oz (bought 3 times), or Barilla Farfalle
+- Whipping cream: Great Value Heavy Whipping Cream, 16 fl oz. Benny's working read of her "1/2" is 1/2 cup, unless she corrects it.
+- Fire roasted tomatoes: Hunt's Fire Roasted Diced Tomatoes
+- Chicken broth: Great Value Chicken Broth
+- Cheddar: Great Value cheddar
+
+These are her usual products per her history, not words from the recipe itself; the original above is unchanged. Seasoned Salt amount is still unstated.
 
 ## Original (verbatim)
 

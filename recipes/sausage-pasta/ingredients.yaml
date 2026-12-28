@@ -5,7 +5,7 @@ ingredients:
   - name: Sausage
     canonical: sausage
     amount: 2 Packages
-    note: Type not stated in the original. Flagged, not invented.
+    note: "Type not stated in the original. Her usual per her Walmart history (at her direction, via Benny): Hillshire Farm Smoked Sausage Rope, 14 oz"
   - name: onion
     canonical: onion
     amount: 1/2
@@ -16,13 +16,15 @@ ingredients:
   - name: Chicken Broth
     canonical: chicken broth
     amount: 2 1/2 cups
+    note: "Her usual per her Walmart history: Great Value Chicken Broth"
   - name: Whipping Cream
     canonical: whipping cream
     amount: '1/2'
-    note: No unit stated in the original. Flagged, not invented.
+    note: "No unit stated in the original. Benny's working read is 1/2 cup unless Kianna corrects it. Her usual: Great Value Heavy Whipping Cream, 16 fl oz"
   - name: fire roasted tomatoes
     canonical: tomatoes
     amount: 1 Can
+    note: "Her usual per her Walmart history: Hunt's Fire Roasted Diced Tomatoes"
   - name: Salt & Pepper
     canonical: salt and pepper
     amount: to liking
@@ -33,12 +35,14 @@ ingredients:
   - name: pasta
     canonical: pasta
     amount: 1 box
-    note: 'Line reads "Add a box of pasta". Type and box size not stated. Flagged, not invented.'
+    note: 'Line reads "Add a box of pasta". Type and box size not stated in the original. Her usuals per her Walmart history: Great Value Bowties, 12 oz, or Barilla Farfalle'
   - name: Cheddar Cheese
     canonical: cheddar
     amount: 2 Cups
+    note: "Her usual per her Walmart history: Great Value cheddar"
 flags:
-  - Sausage type not stated.
-  - Whipping cream unit not stated.
-  - Pasta type and box size not stated.
+  - Sausage type not stated in the recipe; usual identified from her Walmart history.
+  - Whipping cream unit not stated; 1/2 cup is Benny's working read, pending her correction.
+  - Pasta type and box size not stated in the recipe; usuals identified from her Walmart history.
+  - Seasoned salt amount still unstated.
   - No numbered steps, servings, or times in the original.
