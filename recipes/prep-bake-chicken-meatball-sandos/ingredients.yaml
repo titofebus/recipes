@@ -1,0 +1,71 @@
+recipe: prep-bake-chicken-meatball-sandos
+title: "Prep & Bake Chicken Meatball Sandos"
+servings_default: 2
+time_minutes: 30
+calories_per_serving: 760
+protein_g_per_serving: 50
+ingredients:
+  - name: ground chicken
+    amount_2p: 10
+    unit: oz
+    category: protein
+    perishable: true
+  - name: mozzarella cheese
+    amount_2p: 1
+    unit: cup
+    category: dairy
+    perishable: true
+  - name: marinara sauce
+    amount_2p: 5
+    unit: oz
+    category: pantry_jarred
+    perishable: true
+  - name: demi-baguette
+    amount_2p: 2
+    unit: count
+    category: bakery
+    perishable: true
+  - name: mixed greens
+    amount_2p: 2
+    unit: oz
+    category: produce
+    perishable: true
+  - name: panko breadcrumbs
+    amount_2p: 0.25
+    unit: cup
+    category: pantry
+    perishable: false
+  - name: Fry Seasoning
+    amount_2p: 1
+    unit: tbsp
+    category: pantry
+    perishable: false
+  - name: red wine vinegar
+    amount_2p: 5
+    unit: tsp
+    amount_4p_as_printed: "5 tsp"
+    category: pantry
+    perishable: false
+  - name: chili flakes
+    amount_2p: 1
+    unit: tsp
+    category: pantry
+    perishable: false
+  - name: Dijon mustard
+    amount_2p: 2
+    unit: tsp
+    category: pantry
+    perishable: false
+equipment_from_hellofresh:
+  - name: oven-ready tray
+    amount_2p: 1
+    substitute: "8-inch baking dish, per the card"
+pantry:
+  - kosher salt
+  - sugar
+  - olive oil
+  - black pepper
+allergens:
+  - milk
+  - wheat
+  - soy
