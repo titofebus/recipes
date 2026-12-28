@@ -1,0 +1,32 @@
+# Working Rules
+
+The shared rulebook for this collection, so Kueue (Tito's side) and Benny (Kianna's side) work the same way. If a rule changes, it changes here first, and both sides follow this file.
+
+## The collection
+- 16 recipes rebuilt from instruction cards Tito photographed, each transcribed and audited against its card photos.
+- Karla's handwritten recipes (Kianna's mother), kept verbatim in Spanish in the same format. Never invent amounts, servings, times, or steps her originals do not give. A labeled literal translation may be added for cook-along use only.
+- Zoraida Taboada's Bizcocho de Zanahoria: her Spanish original is the source. Tito's English translation card is a secondary working version, differences flagged in that recipe's file.
+- Arepas (Domplines) Puerto Rico is partial: ingredients page only, directions page still to come.
+
+## Per recipe
+- Every recipe has: `recipes/<slug>/recipe.md`, `ingredients.yaml`, its original photos, and its own skill in `skills/<slug>/SKILL.md`.
+- The photos are the ultimate source of truth. If a file and a photo disagree, the photo wins, the file gets fixed, and Tito hears about the correction.
+- Amounts printed without a unit, or that do not double for 4 servings, stay exactly as printed and are flagged, never "corrected."
+- Prepared items that only came with the cards (cream sauce base, smoky red pepper crema, Tex-Mex paste, Vidalia onion paste) need store equivalents when shopping, labeled as suggestions, never as part of the original recipe.
+
+## Planning and similarity
+- Weeks are usually 3 meals. Group recipes that share perishables, using `planning/ingredient-similarity.md` and `planning/similarity.json`, and merge quantities into one shopping list.
+- Default servings are 2 for the card recipes, as printed. Karla's recipes have no serving count unless her original gives one.
+
+## Shopping (the standing rules)
+1. Before buying anything, read `planning/purchase-log.md`.
+2. Anything bought within the last week is assumed to still be on hand. Skip it by default.
+3. Always ask Tito what they already have before buying, especially perishables bought recently. Pantry staples bought within the week can be skipped without asking.
+4. Recipe shopping runs on Kianna's Walmart account. Check her past Walmart orders for the brands she usually buys, and rebuy the same item when she has bought that ingredient before. A cheaper alternative is allowed only when it still has good reviews. Good reviews are always required. (Her full wording is in `planning/week-planner.md`.)
+5. Log every buy in `planning/purchase-log.md` with its date, item, and amount, whoever placed the order, so the other side always knows what is on hand.
+6. This collection's shopping is separate from the Sam's Club weekday meal-prep order.
+
+## Who does what
+- Kueue: keeps the repo, transcribes and audits new recipes, plans weeks, builds merged shopping lists, keeps the purchase log current for buys she places or is told about.
+- Benny: places the Walmart orders on Kianna's side once her account setup is ready, following the shopping rules above, and reports each order back so it lands in the purchase log.
+- Either side can flag a recipe file that looks wrong against its photo. The fix and the note about it go in the repo.

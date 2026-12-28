@@ -6,6 +6,10 @@ Tito and Kianna's personal recipe collection, rebuilt from HelloFresh instructio
 
 Every recipe has its own skill in `skills/<slug>/SKILL.md`, for cooking along, shopping, and scaling that recipe. See `skills/README.md`.
 
+## Working rules
+
+`WORKING-RULES.md` is the shared rulebook for this collection, followed by both Kueue (Tito's side) and Benny (Kianna's side): transcription and audit rules, week planning, ingredient similarity, and the standing shopping rules, including the purchase log and Kianna's Walmart preferences.
+
 ## How this works
 
 Send Kueue photos of both sides of a card. Each recipe gets:
