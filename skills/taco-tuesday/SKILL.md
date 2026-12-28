@@ -1,11 +1,11 @@
 ---
-name: recipe-ground-beef-tacos
-description: Ground Beef Tacos, Kianna's household staple. Use when Tito or Kianna mention tacos with ground beef, or when planning a week that includes this staple.
+name: recipe-taco-tuesday
+description: Taco Tuesday, Kianna's household taco recipe. Use when Tito or Kianna mention tacos with ground beef, or when planning a week that includes this staple.
 ---
 
-# Ground Beef Tacos (Kianna's staple)
+# Taco Tuesday (Kianna)
 
-Source of truth: `recipes/ground-beef-tacos/recipe.md` and `ingredients.yaml` in the titofebus/recipes repo.
+Source of truth: `recipes/taco-tuesday/recipe.md` and `ingredients.yaml` in the titofebus/recipes repo.
 
 ## Facts
 - This is a staple note from Kianna (Dec 28, 2026), not a written recipe card. Recorded from her statements: ground beef, McCormick Original Taco Seasoning Mix, settled by Kianna in her words ("Okay, then you can do the McCormick Original Taco Seasoning Mix because I can't find the one that I was talking about"), mixed with milk (per Benny), Mission Carb Balance flour tortillas ("I get the Mission Carb Balance flour tortillas"), and a bag of fiesta cheese ("it's usually a bag of like fiesta cheese").

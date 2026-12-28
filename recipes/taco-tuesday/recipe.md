@@ -1,4 +1,4 @@
-# Ground Beef Tacos (Kianna's staple)
+# Taco Tuesday (Kianna)
 
 Source: Kianna's staple notes, relayed through Benny, Dec 28, 2026. This is a household staple note, not a written recipe card. Only what Kianna stated is recorded here; amounts, times, and steps she did not give are left blank, not invented.
 
