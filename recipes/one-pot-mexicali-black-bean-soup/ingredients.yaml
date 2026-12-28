@@ -1,0 +1,67 @@
+recipe: one-pot-mexicali-black-bean-soup
+title: "One-Pot Mexicali Black Bean Soup with the Works"
+servings_default: 2
+time_minutes: 20
+calories_per_serving: 620
+protein_g_per_serving: 23
+ingredients:
+  - name: black beans
+    amount_2p: 1
+    unit: count_as_printed_on_card
+    category: pantry_canned
+    perishable: false
+  - name: onion
+    amount_2p: 1
+    unit: count
+    category: produce
+    perishable: true
+  - name: scallions
+    amount_2p: 2
+    unit: count
+    amount_4p_as_printed: "2"
+    category: produce
+    perishable: true
+  - name: cheddar cheese
+    amount_2p: 0.5
+    unit: cup
+    category: dairy
+    perishable: true
+  - name: blue corn tortilla chips
+    amount_2p: 1.5
+    unit: oz
+    category: pantry
+    perishable: false
+  - name: smoky red pepper crema
+    amount_2p: 2
+    unit: tbsp
+    category: hellofresh_prepared
+    perishable: true
+    shopping_note: "HelloFresh prepared sauce, needs a store equivalent when shopping"
+  - name: Tex-Mex paste
+    amount_2p: 1
+    unit: count_as_printed_on_card
+    category: hellofresh_prepared
+    perishable: false
+    shopping_note: "HelloFresh paste, check for a store equivalent when shopping"
+  - name: tomato paste
+    amount_2p: 1
+    unit: count_as_printed_on_card
+    category: pantry
+    perishable: false
+  - name: Southwest Spice Blend
+    amount_2p: 1
+    unit: tbsp
+    category: pantry
+    perishable: false
+  - name: veggie stock concentrate
+    amount_2p: 2
+    unit: count_as_printed_on_card
+    category: pantry
+    perishable: false
+pantry:
+  - kosher salt
+  - cooking oil
+  - black pepper
+allergens:
+  - sesame
+  - milk
