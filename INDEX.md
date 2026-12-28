@@ -6,3 +6,4 @@
 | Chicken Parm Meatballs with Cheesy Bread plus Italian Salad | 35 min | Ground chicken | mayo, Italian seasoning, Parmesan, mozzarella, panko, marinara | Verified Dec 28, 2026 |
 | Loaded Baked Potato Soup with Bacon | 35 min | Bacon | potatoes, white cheddar, sour cream, scallions, garlic powder | Verified Dec 28, 2026 |
 | Mexican-Inspired Chipotle Chicken Quesadillas | 35 min | Chicken thighs | mayo, sour cream, Mexican cheese blend, onion, lime, cilantro | Verified Dec 28, 2026 |
+| Cranberry-Glazed Meatballs with Mashed Potatoes & Roasted Carrots | 30 min | Ground beef | potatoes, sour cream, panko, garlic powder, chicken stock concentrate | Verified Dec 28, 2026 |

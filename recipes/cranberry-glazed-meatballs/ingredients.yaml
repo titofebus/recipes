@@ -1,0 +1,61 @@
+recipe: cranberry-glazed-meatballs
+title: "Cranberry-Glazed Meatballs with Mashed Potatoes & Roasted Carrots"
+servings_default: 2
+time_minutes: 30
+calories_per_serving: 820
+protein_g_per_serving: 34
+ingredients:
+  - name: ground beef
+    amount_2p: 10
+    unit: oz
+    category: protein
+    perishable: true
+  - name: potatoes
+    amount_2p: 16
+    unit: oz
+    category: produce
+    perishable: true
+  - name: carrot
+    amount_2p: 9
+    unit: oz
+    category: produce
+    perishable: true
+  - name: sour cream
+    amount_2p: 3
+    unit: tbsp
+    category: dairy
+    perishable: true
+  - name: cranberry jam
+    amount_2p: 2
+    unit: count_as_printed_on_card
+    category: pantry
+    perishable: false
+  - name: Vidalia onion paste
+    amount_2p: 0.5
+    unit: oz
+    category: hellofresh_prepared
+    perishable: false
+    shopping_note: "HelloFresh prepared ingredient, needs a store equivalent when shopping"
+  - name: panko breadcrumbs
+    amount_2p: 0.25
+    unit: cup
+    category: pantry
+    perishable: false
+  - name: garlic powder
+    amount_2p: 1
+    unit: tsp
+    category: pantry
+    perishable: false
+  - name: chicken stock concentrate
+    amount_2p: 1
+    unit: count_as_printed_on_card
+    category: pantry
+    perishable: false
+pantry:
+  - butter
+  - black pepper
+  - kosher salt
+  - cooking oil
+allergens:
+  - milk
+  - wheat
