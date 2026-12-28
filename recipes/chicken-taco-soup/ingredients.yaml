@@ -1,0 +1,63 @@
+recipe: chicken-taco-soup
+title: "Chicken Taco Soup"
+source: "Karla, Kianna's mother, handwritten original, mixed Spanish and English"
+prep_time_minutes: null
+cook_time_minutes: null
+servings: null
+notes_on_amounts: "Prep/cook times and serves are blank on the original and are not invented here."
+ingredients:
+  - name: tenderloins (chicken)
+    amount: 8
+    unit: count
+    category: protein
+    perishable: true
+    original_wording: "8 tenderloins"
+  - name: taco seasoning
+    amount: 1
+    unit: sobre (packet)
+    category: pantry
+    perishable: false
+    note: "Used in two halves, Steps 1 and 3"
+  - name: cubito de pollo
+    amount: 1
+    unit: count
+    category: pantry
+    perishable: false
+  - name: habichuelas (pintas, negras, rojas)
+    amount: null
+    unit: null
+    note: "No amount on the ingredients page; Step 3 says only 'Potes hab.' with no number"
+    category: pantry_canned
+    perishable: false
+  - name: salsa de tostitos
+    amount: 1
+    unit: pote (jar)
+    category: pantry
+    perishable: false
+    note: "Used in two halves, Steps 1 and 3"
+  - name: maíz
+    amount: 0.5
+    unit: pote (jar)
+    category: pantry_canned
+    perishable: false
+  - name: agua
+    amount: 30
+    unit: oz
+    category: pantry
+    perishable: false
+directions_only_ingredients:
+  - name: diced tomatoes
+    amount: 1
+    unit: pote (jar)
+    note: "Appears only in Step 3 of the directions, not on the ingredients page"
+    category: pantry_canned
+    perishable: false
+serving_additions_from_notes:
+  - queso fiesta
+  - aguacate
+  - sour cream
+  - cilantro
+  - tostitos
+appliance_settings_as_written:
+  - "6 (Chicken)"
+  - "2 (Soup)"

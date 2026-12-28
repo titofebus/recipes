@@ -19,3 +19,4 @@
 | Creamy Sun-Dried Tomato & Chicken Pasta | 25 min | Chicken cutlets | rigatoni, cream sauce base, Parmesan, scallions, garlic powder | Verified Dec 28, 2026 |
 | One-Pot Mexicali Black Bean Soup | 20 min | Black beans (meatless) | onion, scallions, cheddar, Southwest Spice Blend, Tex-Mex paste | Verified Dec 28, 2026 |
 | Carne Guisada (Karla) | Prep 10 min, Cook 35 min | Beef, 1 1/2 lbs | adobo, sofrito, sazón, salsa Goya, laurel, papas | Transcribed from handwritten original, Dec 28, 2026 |
+| Chicken Taco Soup (Karla) | Times blank on original | Chicken tenderloins (8) | taco seasoning, cubito de pollo, habichuelas, salsa de Tostitos, maíz | Transcribed from handwritten original, Dec 28, 2026 |
