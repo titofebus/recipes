@@ -1,54 +1,61 @@
-# Carrot Cake
-Karla's recipe, Kianna's mother, handwritten original on an index card, in English as written
+# Bizcocho de Zanahoria (Carrot Cake)
+Original recipe by Zoraida Taboada, handwritten in Spanish. Tito's English translation card is kept in this folder as a separate, secondary version.
 
-- Source: Karla (Tito's wife Kianna's mother)
-- Source images: `front.jpg` (ingredients side) / `back.jpg` (directions side) in this folder
-- Yield: (35 cupcakes), as written on the card
-- Prep time: (not given on the card)
-- Cook time: Cupcakes 30 minutes at 300 degrees, Cake 35 minutes at 350 degrees, as written (the card writes only "300°" and "350°", no F or C)
-- Status: Transcribed from the handwritten original and checked against both photos, Dec 28, 2026
-- Language note: The original is kept verbatim below, including its spellings and its one Spanish instruction. Nothing has been added: where the card gives no unit or time, none is invented.
+- Source of the original: "FROM THE KITCHEN OF Zoraida Taboada", as written on the card. It came to Kueue through Karla's recipes (Kianna's mother), and Tito confirmed Dec 28, 2026 that the English card sent first was his translation of this original.
+- Source images: `front.jpg` (original card, front) / `back.jpg` (original pink note, back of the card) in this folder. Tito's translation card: `translation-front.jpg` / `translation-back.jpg`.
+- Serves: 35 cup cakes, as written on the original ("SERVES 35 cup cakes")
+- Baking, as written on the original: 300° for 35 to 40 minutes, according to the mold ("Según el molde"). The card writes only "300°", no F or C.
+- Status: Original transcribed verbatim from the photos and checked against them, Dec 28, 2026. Tito's translation card was transcribed in the previous version of this file and is summarized below with its differences flagged.
+- Language note: The original is kept verbatim in Spanish below, including its spellings ("arina", "envace", "bakin"). A literal English translation follows, clearly marked, for cook-along use only.
 
 ## Ingredients, as written on the original
 
 | Ingredient (original wording) | Amount as written |
 |---|---|
-| cups of carrot shaving (like a pound) | 3 |
-| cups of wheat flour (Colador) | 3 |
-| eggs | 4 |
-| cups of sugar | 2 |
-| cooking oil (a little less so its not to greasy) | 1 1/2 (no unit written) |
-| Teaspoon of salt (a little less) | 1 |
-| Teaspoons of cinnamon (you can put 3) | 2 |
-| Teaspoon of baking powder | 2 |
-| Teaspoon of baking soda | 1 |
-
-Small note written under "(35 cupcakes)" on the card: "one pack of a pound can give the 3 cups!", with an arrow to the carrot line.
+| tazas de zanahoria (finitas larguitas) | 3 |
+| tazas de arina de trigo (with "cernirla" written in above the line) | 3 |
+| cucharadita de bakin soda | 1 |
+| cucharaditas bakin powder | 2 |
+| cucharaditas de canela | 2 o 3 |
+| cucharadita de sal | 1 |
+| tazas de azúcar | 2 |
+| taza de aceite | 1 1/2 |
+| huevos | 4 |
 
 ## Directions, as written on the original
 
-1. Mix all dry ingredients (wheat flour, Cinnamon, baking soda, baking powder)
-2. Seperate: oil, sugar, 4 egg, carrots (mix them) ("carrots" is written in small above the line, as an insertion after "egg")
-3. Slowly pour the dry ingredients and mixing it.
-4. mix really well
-5. Put spray or butter in pan. Darle dos golpes "Para eliminar el aire." (with a small drawing of the pan being dropped, in quotes on the card)
-6. Cupcakes -> Just the cupcake cup. Fill to the middle. -> 300° for 30 minutes
-7. Cake -> 350° for 35 min.
+1. Echar aceite, azucar y huevos y se bate. Añadir 3 tazas de zanahoria.
+2. En otro envace se añaden y mezclan todos los demás ingredientes.
+3. Se va echando poco a poco la arina al envace donde está la zanahoria. Se va mezclando poco a poco.
+4. Con una servilleta se le pone mantequilla al molde y un poco de arina de trigo.
+5. Si es para cup cakes no se le pone nada solo el papelito.
+6. Se pone a 300° por 35 min a 40 minutos (Según el molde).
 
-Translation of the Spanish line in Step 5: "Give it two taps / drops, to remove the air." The rest of the card is in English as written.
+### Notes on the back of the original (pink note), as written
+- 1 paquete de una libra puede dar para hacer 3 tazas de zanahorias.
+- * Recordar la arina hay que cernirla y después se hacen las 3 tazas.
+- * Si se quiere añadir pasas o nueces al final de la mezcla.
 
-## Flags and open readings
-- The cooking oil amount is written "1 1/2" with no unit. In context with the other cup amounts it is very likely cups, but the card does not say so, so it is kept unitless here and that reading is marked as a Kueue inference only.
-- Salt is in the ingredient list but is not named in the dry ingredients list in Step 1 (wheat flour, cinnamon, baking soda, baking powder). That is how the card reads, it is not corrected here. A cook following the card literally would add the salt with the wet side or on its own; Karla's card does not say.
-- "(Colador)" after the wheat flour is kept as written. It is Spanish for a strainer or sifter, likely her note about sifting the flour, but the card does not explain it, so it is not expanded further.
-- Temperatures are written as bare degrees, no F or C, kept as written.
-- There is no frosting in this recipe, as written. The card is carrot cake batter only, for cupcakes or a cake.
+### Literal translation (Kueue, for cook-along only, not part of the original)
+Ingredients: 3 cups carrot (fine, long shreds), 3 cups wheat flour (sift it), 1 teaspoon baking soda, 2 teaspoons baking powder, 2 or 3 teaspoons cinnamon, 1 teaspoon salt, 2 cups sugar, 1 1/2 cups oil, 4 eggs.
+Directions: Put the oil, sugar, and eggs in and beat. Add the 3 cups of carrot. In another container, add and mix all the remaining ingredients. Add the flour little by little into the container with the carrot, mixing little by little. With a napkin, put butter on the mold and a little wheat flour. If it is for cupcakes, put nothing, only the little paper liner. Bake at 300° for 35 to 40 minutes (depending on the mold).
+Notes: A one pound package can make 3 cups of carrots. Remember the flour must be sifted, and then the 3 cups are measured. If you want, add raisins or nuts at the end of the mixture.
+
+## Tito's English translation card, and where it differs from the original
+Tito's translation (`translation-front.jpg` / `translation-back.jpg`) is a working version he made, not the source. Differences that matter, all flagged so nobody cooks from the translation by mistake:
+- Baking: the translation splits it into cupcakes at 300° for 30 minutes and cake at 350° for 35 min. The original says only 300° for 35 to 40 minutes, according to the mold, for both.
+- The translation adds "a little less" to the oil and to the salt. The original gives full amounts (1 1/2 taza oil, 1 cucharadita salt) with no reduction.
+- The translation says spray or butter in the pan and tap it twice to remove the air. The original says butter applied with a napkin plus a little flour on the mold, and nothing at all for cupcakes, just the paper liner. No tapping in the original.
+- The translation says fill cupcake cups to the middle. The original does not say that.
+- The translation renders "(Colador)" after the flour, which matches the original's sifting note ("cernirla"), explained fully in the original's back note: sift first, then measure the 3 cups.
+- The original's optional raisins or nuts at the end (back note) do not appear in the translation.
+- The oil unit question from the translation card (it gave "1 1/2" with no unit) is resolved by the original: 1 1/2 taza (cup).
 
 ## Shopping notes
-- Fresh / perishable: carrots (3 cups shaved, about a pound, one pound pack per her note), eggs (4)
-- Pantry to check first: wheat flour (3 cups), sugar (2 cups), cooking oil, salt, cinnamon, baking powder, baking soda, plus spray or butter for the pan
+- Fresh / perishable: zanahoria (3 cups, finitas larguitas, one pound package per her note), huevos (4)
+- Pantry to check first: arina de trigo (3 cups, measured after sifting), azúcar (2 cups), aceite (1 1/2 cups), canela, bakin powder, bakin soda, sal, mantequilla for the mold, and optional pasas o nueces
 
 ## Cook-along notes
-- Her adjustments are built into the ingredient list: a little less oil so it is not too greasy, a little less salt, and cinnamon can go up to 3 teaspoons.
-- Fill cupcake cups only to the middle, per Step 6.
-- Tap the pan twice to remove air before baking, per Step 5.
+- Sift the flour first, then measure the 3 cups, per the back note.
+- Flour goes into the carrot mixture little by little, mixing as you go.
+- Raisins or nuts, if wanted, go in at the very end.

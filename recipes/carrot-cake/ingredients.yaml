@@ -1,60 +1,61 @@
 recipe: carrot-cake
-title: "Carrot Cake"
-source: "Karla, Kianna's mother, handwritten original on an index card, in English"
-yield_as_written: "35 cupcakes"
+title: "Bizcocho de Zanahoria (Carrot Cake)"
+source: "Original by Zoraida Taboada, handwritten in Spanish; via Karla's recipes. Tito's English translation card is kept as translation-front.jpg / translation-back.jpg and is NOT the source."
+serves_as_written: "35 cup cakes"
+baking_as_written: "300 degrees, 35 to 40 minutes, according to the mold"
 ingredients:
-  - name: carrot shaving
+  - name: zanahoria (carrot, finitas larguitas)
     amount: 3
-    unit: cups
-    note: "like a pound; her note: one pack of a pound can give the 3 cups"
+    unit: tazas (cups)
+    note: "Her back note: 1 paquete de una libra puede dar para hacer 3 tazas"
     category: produce
     perishable: true
-  - name: wheat flour
+  - name: arina de trigo (wheat flour)
     amount: 3
-    unit: cups
-    note: "'(Colador)' written after it on the card, kept as written"
+    unit: tazas (cups)
+    note: "Cernirla: sift first, then measure the 3 cups, per her back note"
     category: pantry
     perishable: false
-  - name: eggs
+  - name: bakin soda (baking soda)
+    amount: 1
+    unit: cucharadita (teaspoon)
+    category: pantry
+    perishable: false
+  - name: bakin powder (baking powder)
+    amount: 2
+    unit: cucharaditas (teaspoons)
+    category: pantry
+    perishable: false
+  - name: canela (cinnamon)
+    amount: "2 o 3"
+    unit: cucharaditas (teaspoons)
+    category: pantry
+    perishable: false
+  - name: sal (salt)
+    amount: 1
+    unit: cucharadita (teaspoon)
+    category: pantry
+    perishable: false
+  - name: azúcar (sugar)
+    amount: 2
+    unit: tazas (cups)
+    category: pantry
+    perishable: false
+  - name: aceite (oil)
+    amount: 1.5
+    unit: taza (cup)
+    note: "Unit is given in the original. Tito's translation card omitted it."
+    category: pantry
+    perishable: false
+  - name: huevos (eggs)
     amount: 4
     unit: count
     category: dairy
     perishable: true
-  - name: sugar
-    amount: 2
-    unit: cups
-    category: pantry
-    perishable: false
-  - name: cooking oil
-    amount: 1.5
-    unit: null
-    note: "No unit written on the card; cups is a Kueue inference from context only. Her note: a little less so its not to greasy"
-    category: pantry
-    perishable: false
-  - name: salt
-    amount: 1
-    unit: teaspoon
-    note: "Her note: a little less. Salt is not named in the dry mix list in her Step 1, as written."
-    category: pantry
-    perishable: false
-  - name: cinnamon
-    amount: 2
-    unit: teaspoons
-    note: "Her note: you can put 3"
-    category: pantry
-    perishable: false
-  - name: baking powder
-    amount: 2
-    unit: teaspoon
-    category: pantry
-    perishable: false
-  - name: baking soda
-    amount: 1
-    unit: teaspoon
-    category: pantry
-    perishable: false
-pantry_extra_from_directions:
-  - spray or butter (for the pan)
-baking_as_written:
-  cupcakes: "300 degrees, 30 minutes, fill cup to the middle"
-  cake: "350 degrees, 35 min"
+optional_from_back_note:
+  - pasas (raisins), al final de la mezcla
+  - nueces (nuts), al final de la mezcla
+for_the_mold:
+  - mantequilla (butter, applied with a napkin)
+  - un poco de arina de trigo (a little wheat flour)
+  - "cupcakes: nothing, only el papelito (the paper liner)"

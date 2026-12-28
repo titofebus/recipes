@@ -20,4 +20,4 @@
 | One-Pot Mexicali Black Bean Soup | 20 min | Black beans (meatless) | onion, scallions, cheddar, Southwest Spice Blend, Tex-Mex paste | Verified Dec 28, 2026 |
 | Carne Guisada (Karla) | Prep 10 min, Cook 35 min | Beef, 1 1/2 lbs | adobo, sofrito, sazón, salsa Goya, laurel, papas | Transcribed from handwritten original, Dec 28, 2026 |
 | Chicken Taco Soup (Karla) | Times blank on original | Chicken tenderloins (8) | taco seasoning, cubito de pollo, habichuelas, salsa de Tostitos, maíz | Transcribed from handwritten original, Dec 28, 2026 |
-| Carrot Cake (Karla) | Cupcakes 30 min at 300°, Cake 35 min at 350° | Carrots, eggs (baking) | wheat flour, sugar, cinnamon, baking powder, baking soda | Transcribed from handwritten original, Dec 28, 2026 |
+| Bizcocho de Zanahoria / Carrot Cake (Zoraida Taboada, via Karla) | 35 to 40 min at 300° (as written) | Carrots, eggs (baking) | arina de trigo, azúcar, canela, bakin powder, bakin soda, aceite | Original in Spanish transcribed verbatim, Dec 28, 2026; Tito's English translation card kept separately in the same folder |
