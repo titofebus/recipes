@@ -1,0 +1,71 @@
+recipe: southwest-chicken-quesadillas
+title: "Southwest Chicken Quesadillas with Mandarin Salsa & Red Pepper Crema"
+servings_default: 2
+time_minutes: 25
+calories_per_serving: 630
+protein_g_per_serving: 45
+ingredients:
+  - name: chopped chicken breast
+    amount_2p: 10
+    unit: oz
+    category: protein
+    perishable: true
+  - name: flour tortillas
+    amount_2p: 2
+    unit: count
+    category: bakery
+    perishable: true
+  - name: Mexican cheese blend
+    amount_2p: 0.5
+    unit: cup
+    category: dairy
+    perishable: true
+  - name: tomato
+    amount_2p: 1
+    unit: count
+    category: produce
+    perishable: true
+  - name: onion
+    amount_2p: 1
+    unit: count
+    category: produce
+    perishable: true
+  - name: scallions
+    amount_2p: 2
+    unit: count
+    category: produce
+    perishable: true
+  - name: cilantro
+    amount_2p: 0.25
+    unit: oz
+    category: produce
+    perishable: true
+  - name: lime
+    amount_2p: 1
+    unit: count
+    category: produce
+    perishable: true
+  - name: mandarin orange slices
+    amount_2p: 4
+    unit: oz
+    category: produce_canned
+    perishable: false
+  - name: smoky red pepper crema
+    amount_2p: 2
+    unit: tbsp
+    category: hellofresh_prepared
+    perishable: true
+    shopping_note: "HelloFresh prepared sauce, needs a store equivalent when shopping"
+  - name: Southwest Spice Blend
+    amount_2p: 1
+    unit: tbsp
+    category: pantry
+    perishable: false
+pantry:
+  - kosher salt
+  - cooking oil
+  - black pepper
+allergens:
+  - milk
+  - soy
+  - wheat

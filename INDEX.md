@@ -14,3 +14,4 @@
 | Italian Chicken over Lemony Spaghetti | 30 min | Chicken cutlets | zucchini, lemon, Parmesan, Italian seasoning, chili flakes, sour cream | Verified Dec 28, 2026 |
 | Prep & Bake Chicken Meatball Sandos | 30 min | Ground chicken | marinara, mozzarella, panko, Dijon, chili flakes | Verified Dec 28, 2026 |
 | Cheesy Buffalo Chicken Cheesesteaks | 30 min | Chicken breast | potatoes, onion, demi-baguette, mozzarella, Monterey Jack, Frank's Seasoning, garlic powder | Verified Dec 28, 2026 |
+| Southwest Chicken Quesadillas | 25 min | Chicken breast | Mexican cheese blend, onion, lime, cilantro, scallions | Verified Dec 28, 2026 |
