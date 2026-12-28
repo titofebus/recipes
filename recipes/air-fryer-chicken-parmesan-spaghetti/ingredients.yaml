@@ -1,0 +1,68 @@
+recipe: air-fryer-chicken-parmesan-spaghetti
+title: "Air Fryer Chicken Parmesan & Spaghetti with Cheesy Panko Crust, Marinara & Basil"
+servings_default: 2
+time_minutes: 20
+calories_per_serving: 990
+protein_g_per_serving: 63
+equipment:
+  - air fryer
+ingredients:
+  - name: chicken cutlets
+    amount_2p: 12
+    unit: oz
+    category: protein
+    perishable: true
+  - name: spaghetti
+    amount_2p: 6
+    unit: oz
+    category: pasta
+    perishable: false
+  - name: marinara sauce
+    amount_2p: 14
+    unit: oz
+    category: pantry_jarred
+    perishable: true
+  - name: mozzarella cheese
+    amount_2p: 0.5
+    unit: cup
+    category: dairy
+    perishable: true
+  - name: Parmesan cheese
+    amount_2p: 3
+    unit: tbsp
+    category: dairy
+    perishable: true
+  - name: sour cream
+    amount_2p: 1.5
+    unit: tbsp
+    category: dairy
+    perishable: true
+  - name: basil paste
+    amount_2p: 1
+    unit: oz
+    category: produce_prepared
+    perishable: true
+  - name: panko breadcrumbs
+    amount_2p: 0.25
+    unit: cup
+    category: pantry
+    perishable: false
+  - name: Italian seasoning
+    amount_2p: 1
+    unit: tbsp
+    category: pantry
+    perishable: false
+  - name: garlic powder
+    amount_2p: 1
+    unit: tsp
+    category: pantry
+    perishable: false
+pantry:
+  - kosher salt
+  - olive oil
+  - cooking spray
+  - butter
+  - black pepper
+allergens:
+  - milk
+  - wheat

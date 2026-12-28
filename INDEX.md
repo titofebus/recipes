@@ -15,3 +15,4 @@
 | Prep & Bake Chicken Meatball Sandos | 30 min | Ground chicken | marinara, mozzarella, panko, Dijon, chili flakes | Verified Dec 28, 2026 |
 | Cheesy Buffalo Chicken Cheesesteaks | 30 min | Chicken breast | potatoes, onion, demi-baguette, mozzarella, Monterey Jack, Frank's Seasoning, garlic powder | Verified Dec 28, 2026 |
 | Southwest Chicken Quesadillas | 25 min | Chicken breast | Mexican cheese blend, onion, lime, cilantro, scallions | Verified Dec 28, 2026 |
+| Air Fryer Chicken Parmesan & Spaghetti | 20 min | Chicken cutlets | spaghetti, marinara, mozzarella, Parmesan, panko, Italian seasoning | Verified Dec 28, 2026 |
