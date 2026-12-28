@@ -1,0 +1,67 @@
+recipe: chicken-parm-meatballs-with-cheesy-bread
+title: "Chicken Parm Meatballs with Cheesy Bread plus Italian Salad"
+servings_default: 2
+time_minutes: 35
+calories_per_serving: 1000
+protein_g_per_serving: 52
+ingredients:
+  - name: ground chicken
+    amount_2p: 10
+    unit: oz
+    category: protein
+    perishable: true
+  - name: marinara sauce
+    amount_2p: 14
+    unit: oz
+    category: pantry_jarred
+    perishable: true
+  - name: baby lettuce
+    amount_2p: 1
+    unit: count_as_printed_on_card
+    category: produce
+    perishable: true
+  - name: mozzarella cheese
+    amount_2p: 0.5
+    unit: cup
+    category: dairy
+    perishable: true
+  - name: Parmesan cheese block
+    amount_2p: 2
+    unit: count_as_printed_on_card
+    category: dairy
+    perishable: true
+  - name: ciabatta
+    amount_2p: 1
+    unit: count
+    category: bakery
+    perishable: true
+  - name: Italian dressing
+    amount_2p: 1.5
+    unit: oz
+    category: pantry
+    perishable: false
+  - name: Italian seasoning
+    amount_2p: 1
+    unit: tbsp
+    category: pantry
+    perishable: false
+  - name: panko breadcrumbs
+    amount_2p: 0.25
+    unit: cup
+    category: pantry
+    perishable: false
+  - name: mayonnaise
+    amount_2p: 2
+    unit: tbsp
+    category: pantry
+    perishable: false
+pantry:
+  - kosher salt
+  - olive oil
+  - cooking oil
+  - black pepper
+allergens:
+  - milk
+  - eggs
+  - wheat
+  - soy
