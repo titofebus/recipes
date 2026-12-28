@@ -1,0 +1,55 @@
+recipe: creamy-sun-dried-tomato-chicken-pasta
+title: "Creamy Sun-Dried Tomato & Chicken Pasta with Parmesan & Scallions"
+servings_default: 2
+time_minutes: 25
+calories_per_serving: 780
+protein_g_per_serving: 55
+ingredients:
+  - name: chicken cutlets
+    amount_2p: 12
+    unit: oz
+    category: protein
+    perishable: true
+  - name: rigatoni pasta
+    amount_2p: 6
+    unit: oz
+    category: pasta
+    perishable: false
+  - name: Parmesan cheese
+    amount_2p: 3
+    unit: tbsp
+    category: dairy
+    perishable: true
+  - name: scallions
+    amount_2p: 2
+    unit: count
+    category: produce
+    perishable: true
+  - name: sun-dried tomatoes
+    amount_2p: 1.5
+    unit: oz
+    category: pantry
+    perishable: false
+  - name: cream sauce base
+    amount_2p: 4
+    unit: oz
+    category: hellofresh_prepared
+    perishable: true
+    shopping_note: "HelloFresh prepared base, needs a store equivalent when shopping"
+  - name: chicken stock concentrate
+    amount_2p: 1
+    unit: count_as_printed_on_card
+    category: pantry
+    perishable: false
+  - name: garlic powder
+    amount_2p: 1
+    unit: tsp
+    category: pantry
+    perishable: false
+pantry:
+  - kosher salt
+  - cooking oil
+  - black pepper
+allergens:
+  - wheat
+  - milk

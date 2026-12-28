@@ -16,3 +16,4 @@
 | Cheesy Buffalo Chicken Cheesesteaks | 30 min | Chicken breast | potatoes, onion, demi-baguette, mozzarella, Monterey Jack, Frank's Seasoning, garlic powder | Verified Dec 28, 2026 |
 | Southwest Chicken Quesadillas | 25 min | Chicken breast | Mexican cheese blend, onion, lime, cilantro, scallions | Verified Dec 28, 2026 |
 | Air Fryer Chicken Parmesan & Spaghetti | 20 min | Chicken cutlets | spaghetti, marinara, mozzarella, Parmesan, panko, Italian seasoning | Verified Dec 28, 2026 |
+| Creamy Sun-Dried Tomato & Chicken Pasta | 25 min | Chicken cutlets | rigatoni, cream sauce base, Parmesan, scallions, garlic powder | Verified Dec 28, 2026 |
