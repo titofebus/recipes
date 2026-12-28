@@ -1,6 +1,10 @@
 # Recipes
 
-Tito and Kianna's personal recipe collection, rebuilt from HelloFresh instruction cards we already own. No HelloFresh subscription needed.
+Tito and Kianna's personal recipe collection, rebuilt from HelloFresh instruction cards we already own, plus Karla's recipes (Kianna's mother) transcribed from her handwritten originals in Spanish. No HelloFresh subscription needed.
+
+## Skills
+
+Every recipe has its own skill in `skills/<slug>/SKILL.md`, for cooking along, shopping, and scaling that recipe. See `skills/README.md`.
 
 ## How this works
 

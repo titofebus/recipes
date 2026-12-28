@@ -59,7 +59,7 @@ butter, black pepper, kosher salt, cooking oil
 - Ground meat is fully cooked when internal temperature reaches 160 degrees.
 
 ### 5. Glaze Meatballs
-- While meatballs cook, in a small bowl, whisk together jam, stock concentrate, and 1/4 cup water (1/3 cup for 4 servings).
+- While meatballs cook, in a small bowl, whisk together jam, stock concentrate, and 1/4 cup water (1/2 cup for 4 servings).
 - Pour jam mixture into pan with meatballs. Bring to a simmer, then reduce heat to low. Cover and cook until meatballs are coated and cooked through, 5 minutes. TIP: If glaze seems too thick, add a splash of water.
 
 ### 6. Serve

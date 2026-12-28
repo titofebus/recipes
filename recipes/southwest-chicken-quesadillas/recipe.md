@@ -49,7 +49,7 @@ kosher salt, cooking oil, black pepper
 ### 2. Cook Chicken
 - Open package of chicken and drain off any excess liquid.
 - Heat a drizzle of oil in a large pan over medium-high heat. Add chicken, onion, Southwest Spice Blend, salt, and pepper. Cook, stirring occasionally, until browned and cooked through, 4-6 minutes.
-- Add 1/4 cup water (1/3 cup for 4 servings); cook until evaporated, 1-2 minutes. Turn off heat; transfer to a large bowl.
+- Add 1/4 cup water (1/2 cup for 4 servings); cook until evaporated, 1-2 minutes. Turn off heat; transfer to a large bowl.
 - Poultry is fully cooked when internal temperature reaches 165 degrees.
 
 ### 3. Cook Quesadillas
