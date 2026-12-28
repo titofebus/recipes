@@ -26,6 +26,19 @@ The shared rulebook for this collection, so Kueue (Tito's side) and Benny (Kiann
 5. Log every buy in `planning/purchase-log.md` with its date, item, and amount, whoever placed the order, so the other side always knows what is on hand.
 6. This collection's shopping is separate from the Sam's Club weekday meal-prep order.
 
+## Recipe costing (Kianna's decisions, Dec 28, 2026)
+Her words: "Per meal cost: you can do both. If I haven't told you I'm missing like salt and pepper and stuff, then you can count the pantry staple as zero. Let's price my usual brands for now. And then for pears, I guess if they use the same ingredients and you'll be buying like one bag of cheese for two recipes, then you can put them together. And yes, cost for two people, and it's going to be a one time table. And you can use your username."
+
+In practice:
+- Per-meal cost is shown both ways: full package price and the portion actually used.
+- Pantry staples (salt, pepper, and the like) count as $0 unless Kianna says she is missing them.
+- Prices use Kianna's usual brands (from her Walmart history) for now.
+- Pairs: recipes that share an ingredient get priced together when one package covers both (her example: one bag of cheese for two recipes).
+- Costs are for two people.
+- The costing table is a one-time table, not a recurring job.
+- Delivery is to the house.
+- GitHub: Benny uses his own username for repo work; Kueue invites it when it exists.
+
 ## Who does what
 - Kueue: keeps the repo, transcribes and audits new recipes, plans weeks, builds merged shopping lists, keeps the purchase log current for buys she places or is told about.
 - Benny: places the Walmart orders on Kianna's side once her account setup is ready, following the shopping rules above, and reports each order back so it lands in the purchase log.
