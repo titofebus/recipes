@@ -1,0 +1,1154 @@
+{
+ "generated": "2026-12-28",
+ "method": "Canonical ingredient names from each recipe's ingredients.yaml; similarity = count of shared canonical ingredients.",
+ "hub_ingredients": {
+  "onion": 8,
+  "garlic powder": 7,
+  "potatoes": 7,
+  "sour cream": 6,
+  "mozzarella": 5,
+  "marinara": 4,
+  "panko": 4,
+  "parmesan": 4,
+  "ground beef": 4,
+  "chicken stock concentrate": 4,
+  "scallions": 4,
+  "chicken cutlets": 3,
+  "italian seasoning": 3,
+  "carrots": 3,
+  "chicken breast": 3,
+  "buns": 3,
+  "mayonnaise": 3,
+  "cream sauce base": 3,
+  "chili flakes": 3,
+  "mexican cheese blend": 3,
+  "spaghetti": 2,
+  "baking powder": 2,
+  "oil": 2,
+  "salt": 2,
+  "water": 2,
+  "wheat flour": 2,
+  "bouillon": 2,
+  "green pepper": 2,
+  "demi-baguette": 2,
+  "frank's seasoning": 2,
+  "monterey jack": 2,
+  "dijon": 2,
+  "ground chicken": 2,
+  "lettuce": 2,
+  "garlic": 2,
+  "lemon": 2,
+  "zucchini": 2,
+  "crispy fried onions": 2,
+  "hot sauce": 2,
+  "ranch dressing": 2,
+  "white cheddar cheese": 2,
+  "cilantro": 2,
+  "lime": 2,
+  "vinegar": 2,
+  "smoky red pepper crema": 2,
+  "southwest spice": 2
+ },
+ "recipe_ingredient_sets": {
+  "air-fryer-chicken-parmesan-spaghetti": [
+   "basil paste",
+   "chicken cutlets",
+   "garlic powder",
+   "italian seasoning",
+   "marinara",
+   "mozzarella",
+   "panko",
+   "parmesan",
+   "sour cream",
+   "spaghetti"
+  ],
+  "arepas-domplines-puerto-rico": [
+   "baking powder",
+   "oil",
+   "salt",
+   "water",
+   "wheat flour"
+  ],
+  "carne-guisada": [
+   "adobo",
+   "bouillon",
+   "carne",
+   "dientes ajo",
+   "green pepper",
+   "hojas laurel",
+   "olives",
+   "onion",
+   "potatoes",
+   "salsa goya",
+   "sobre saz\u00f3n",
+   "sofrito"
+  ],
+  "carrot-cake": [
+   "baking powder",
+   "baking soda",
+   "carrots",
+   "cinnamon",
+   "eggs",
+   "oil",
+   "salt",
+   "sugar",
+   "wheat flour"
+  ],
+  "cheesy-buffalo-chicken-cheesesteaks": [
+   "blue cheese dressing",
+   "chicken breast",
+   "demi-baguette",
+   "frank's hot sauce",
+   "frank's seasoning",
+   "garlic powder",
+   "monterey jack",
+   "mozzarella",
+   "onion",
+   "potatoes"
+  ],
+  "cheesy-smashed-burgers": [
+   "buns",
+   "dijon",
+   "ground beef",
+   "ketchup",
+   "mayonnaise",
+   "old bay seasoning",
+   "onion",
+   "potatoes",
+   "white cheddar cheese, shredded"
+  ],
+  "chicken-parm-meatballs-with-cheesy-bread": [
+   "bread rolls",
+   "ground chicken",
+   "italian dressing",
+   "italian seasoning",
+   "lettuce",
+   "marinara",
+   "mayonnaise",
+   "mozzarella",
+   "panko",
+   "parmesan cheese block"
+  ],
+  "chicken-penne-al-limone": [
+   "chicken breast",
+   "cream sauce base",
+   "garlic",
+   "lemon",
+   "parmesan",
+   "parsley",
+   "penne",
+   "zucchini"
+  ],
+  "chicken-taco-soup": [
+   "beans",
+   "bouillon",
+   "chicken tenderloins",
+   "corn",
+   "diced tomatoes",
+   "salsa",
+   "taco seasoning",
+   "water"
+  ],
+  "cranberry-glazed-meatballs": [
+   "carrots",
+   "chicken stock concentrate",
+   "cranberry jam",
+   "garlic powder",
+   "ground beef",
+   "panko",
+   "potatoes",
+   "sour cream",
+   "vidalia onion paste"
+  ],
+  "creamy-sun-dried-tomato-chicken-pasta": [
+   "chicken cutlets",
+   "chicken stock concentrate",
+   "cream sauce base",
+   "garlic powder",
+   "parmesan",
+   "rigatoni pasta",
+   "scallions",
+   "sun-dried tomatoes"
+  ],
+  "firehouse-cheeseburgers": [
+   "buns",
+   "crispy fried onions",
+   "frank's seasoning",
+   "garlic powder",
+   "ground beef",
+   "hot sauce",
+   "monterey jack",
+   "potatoes",
+   "ranch dressing",
+   "sour cream"
+  ],
+  "italian-chicken-over-lemony-spaghetti": [
+   "chicken cutlets",
+   "chicken stock concentrate",
+   "chili flakes",
+   "garlic",
+   "italian seasoning",
+   "lemon",
+   "parmesan",
+   "sour cream",
+   "spaghetti",
+   "zucchini"
+  ],
+  "loaded-baked-potato-soup-with-bacon": [
+   "bacon",
+   "chicken stock concentrate",
+   "cornstarch",
+   "cream sauce base",
+   "garlic powder",
+   "hot sauce",
+   "mexican cheese blend",
+   "potatoes",
+   "scallions",
+   "sour cream",
+   "white cheddar cheese"
+  ],
+  "mexican-inspired-chipotle-chicken-quesadillas": [
+   "cabbage",
+   "chicken thighs",
+   "chipotle puree",
+   "cilantro",
+   "corn tortillas",
+   "lime",
+   "mayonnaise",
+   "mexican cheese blend",
+   "onion",
+   "sour cream",
+   "vinegar"
+  ],
+  "one-pot-mexicali-black-bean-soup": [
+   "black beans",
+   "onion",
+   "scallions",
+   "smoky red pepper crema",
+   "southwest spice",
+   "tex-mex paste",
+   "tomato paste",
+   "tortilla chips",
+   "veggie stock concentrate",
+   "white cheddar"
+  ],
+  "pepperoni-caramelized-onion-pitza-bar": [
+   "carrots",
+   "chili flakes",
+   "garlic powder",
+   "green pepper",
+   "marinara",
+   "mozzarella",
+   "onion",
+   "pepperoni",
+   "pitas",
+   "ranch dressing"
+  ],
+  "prep-bake-chicken-meatball-sandos": [
+   "chili flakes",
+   "demi-baguette",
+   "dijon",
+   "fry seasoning",
+   "ground chicken",
+   "lettuce",
+   "marinara",
+   "mozzarella",
+   "panko",
+   "vinegar"
+  ],
+  "southwest-chicken-quesadillas": [
+   "chicken breast",
+   "cilantro",
+   "flour tortillas",
+   "lime",
+   "mandarin oranges",
+   "mexican cheese blend",
+   "onion",
+   "scallions",
+   "smoky red pepper crema",
+   "southwest spice",
+   "tomato"
+  ],
+  "white-cheddar-crunch-burgers": [
+   "buns",
+   "crispy fried onions",
+   "ground beef",
+   "mustard",
+   "onion",
+   "potatoes",
+   "white cheddar cheese"
+  ]
+ },
+ "pairs": [
+  {
+   "a": "air-fryer-chicken-parmesan-spaghetti",
+   "b": "italian-chicken-over-lemony-spaghetti",
+   "shared_count": 5,
+   "shared": [
+    "chicken cutlets",
+    "italian seasoning",
+    "parmesan",
+    "sour cream",
+    "spaghetti"
+   ]
+  },
+  {
+   "a": "chicken-parm-meatballs-with-cheesy-bread",
+   "b": "prep-bake-chicken-meatball-sandos",
+   "shared_count": 5,
+   "shared": [
+    "ground chicken",
+    "lettuce",
+    "marinara",
+    "mozzarella",
+    "panko"
+   ]
+  },
+  {
+   "a": "air-fryer-chicken-parmesan-spaghetti",
+   "b": "chicken-parm-meatballs-with-cheesy-bread",
+   "shared_count": 4,
+   "shared": [
+    "italian seasoning",
+    "marinara",
+    "mozzarella",
+    "panko"
+   ]
+  },
+  {
+   "a": "arepas-domplines-puerto-rico",
+   "b": "carrot-cake",
+   "shared_count": 4,
+   "shared": [
+    "baking powder",
+    "oil",
+    "salt",
+    "wheat flour"
+   ]
+  },
+  {
+   "a": "cheesy-buffalo-chicken-cheesesteaks",
+   "b": "firehouse-cheeseburgers",
+   "shared_count": 4,
+   "shared": [
+    "frank's seasoning",
+    "garlic powder",
+    "monterey jack",
+    "potatoes"
+   ]
+  },
+  {
+   "a": "cheesy-smashed-burgers",
+   "b": "white-cheddar-crunch-burgers",
+   "shared_count": 4,
+   "shared": [
+    "buns",
+    "ground beef",
+    "onion",
+    "potatoes"
+   ]
+  },
+  {
+   "a": "chicken-penne-al-limone",
+   "b": "italian-chicken-over-lemony-spaghetti",
+   "shared_count": 4,
+   "shared": [
+    "garlic",
+    "lemon",
+    "parmesan",
+    "zucchini"
+   ]
+  },
+  {
+   "a": "cranberry-glazed-meatballs",
+   "b": "firehouse-cheeseburgers",
+   "shared_count": 4,
+   "shared": [
+    "garlic powder",
+    "ground beef",
+    "potatoes",
+    "sour cream"
+   ]
+  },
+  {
+   "a": "cranberry-glazed-meatballs",
+   "b": "loaded-baked-potato-soup-with-bacon",
+   "shared_count": 4,
+   "shared": [
+    "chicken stock concentrate",
+    "garlic powder",
+    "potatoes",
+    "sour cream"
+   ]
+  },
+  {
+   "a": "creamy-sun-dried-tomato-chicken-pasta",
+   "b": "loaded-baked-potato-soup-with-bacon",
+   "shared_count": 4,
+   "shared": [
+    "chicken stock concentrate",
+    "cream sauce base",
+    "garlic powder",
+    "scallions"
+   ]
+  },
+  {
+   "a": "firehouse-cheeseburgers",
+   "b": "loaded-baked-potato-soup-with-bacon",
+   "shared_count": 4,
+   "shared": [
+    "garlic powder",
+    "hot sauce",
+    "potatoes",
+    "sour cream"
+   ]
+  },
+  {
+   "a": "firehouse-cheeseburgers",
+   "b": "white-cheddar-crunch-burgers",
+   "shared_count": 4,
+   "shared": [
+    "buns",
+    "crispy fried onions",
+    "ground beef",
+    "potatoes"
+   ]
+  },
+  {
+   "a": "mexican-inspired-chipotle-chicken-quesadillas",
+   "b": "southwest-chicken-quesadillas",
+   "shared_count": 4,
+   "shared": [
+    "cilantro",
+    "lime",
+    "mexican cheese blend",
+    "onion"
+   ]
+  },
+  {
+   "a": "one-pot-mexicali-black-bean-soup",
+   "b": "southwest-chicken-quesadillas",
+   "shared_count": 4,
+   "shared": [
+    "onion",
+    "scallions",
+    "smoky red pepper crema",
+    "southwest spice"
+   ]
+  },
+  {
+   "a": "air-fryer-chicken-parmesan-spaghetti",
+   "b": "cranberry-glazed-meatballs",
+   "shared_count": 3,
+   "shared": [
+    "garlic powder",
+    "panko",
+    "sour cream"
+   ]
+  },
+  {
+   "a": "air-fryer-chicken-parmesan-spaghetti",
+   "b": "creamy-sun-dried-tomato-chicken-pasta",
+   "shared_count": 3,
+   "shared": [
+    "chicken cutlets",
+    "garlic powder",
+    "parmesan"
+   ]
+  },
+  {
+   "a": "air-fryer-chicken-parmesan-spaghetti",
+   "b": "pepperoni-caramelized-onion-pitza-bar",
+   "shared_count": 3,
+   "shared": [
+    "garlic powder",
+    "marinara",
+    "mozzarella"
+   ]
+  },
+  {
+   "a": "air-fryer-chicken-parmesan-spaghetti",
+   "b": "prep-bake-chicken-meatball-sandos",
+   "shared_count": 3,
+   "shared": [
+    "marinara",
+    "mozzarella",
+    "panko"
+   ]
+  },
+  {
+   "a": "cheesy-buffalo-chicken-cheesesteaks",
+   "b": "pepperoni-caramelized-onion-pitza-bar",
+   "shared_count": 3,
+   "shared": [
+    "garlic powder",
+    "mozzarella",
+    "onion"
+   ]
+  },
+  {
+   "a": "cheesy-smashed-burgers",
+   "b": "firehouse-cheeseburgers",
+   "shared_count": 3,
+   "shared": [
+    "buns",
+    "ground beef",
+    "potatoes"
+   ]
+  },
+  {
+   "a": "creamy-sun-dried-tomato-chicken-pasta",
+   "b": "italian-chicken-over-lemony-spaghetti",
+   "shared_count": 3,
+   "shared": [
+    "chicken cutlets",
+    "chicken stock concentrate",
+    "parmesan"
+   ]
+  },
+  {
+   "a": "pepperoni-caramelized-onion-pitza-bar",
+   "b": "prep-bake-chicken-meatball-sandos",
+   "shared_count": 3,
+   "shared": [
+    "chili flakes",
+    "marinara",
+    "mozzarella"
+   ]
+  },
+  {
+   "a": "air-fryer-chicken-parmesan-spaghetti",
+   "b": "cheesy-buffalo-chicken-cheesesteaks",
+   "shared_count": 2,
+   "shared": [
+    "garlic powder",
+    "mozzarella"
+   ]
+  },
+  {
+   "a": "air-fryer-chicken-parmesan-spaghetti",
+   "b": "firehouse-cheeseburgers",
+   "shared_count": 2,
+   "shared": [
+    "garlic powder",
+    "sour cream"
+   ]
+  },
+  {
+   "a": "air-fryer-chicken-parmesan-spaghetti",
+   "b": "loaded-baked-potato-soup-with-bacon",
+   "shared_count": 2,
+   "shared": [
+    "garlic powder",
+    "sour cream"
+   ]
+  },
+  {
+   "a": "carne-guisada",
+   "b": "cheesy-buffalo-chicken-cheesesteaks",
+   "shared_count": 2,
+   "shared": [
+    "onion",
+    "potatoes"
+   ]
+  },
+  {
+   "a": "carne-guisada",
+   "b": "cheesy-smashed-burgers",
+   "shared_count": 2,
+   "shared": [
+    "onion",
+    "potatoes"
+   ]
+  },
+  {
+   "a": "carne-guisada",
+   "b": "pepperoni-caramelized-onion-pitza-bar",
+   "shared_count": 2,
+   "shared": [
+    "green pepper",
+    "onion"
+   ]
+  },
+  {
+   "a": "carne-guisada",
+   "b": "white-cheddar-crunch-burgers",
+   "shared_count": 2,
+   "shared": [
+    "onion",
+    "potatoes"
+   ]
+  },
+  {
+   "a": "cheesy-buffalo-chicken-cheesesteaks",
+   "b": "cheesy-smashed-burgers",
+   "shared_count": 2,
+   "shared": [
+    "onion",
+    "potatoes"
+   ]
+  },
+  {
+   "a": "cheesy-buffalo-chicken-cheesesteaks",
+   "b": "cranberry-glazed-meatballs",
+   "shared_count": 2,
+   "shared": [
+    "garlic powder",
+    "potatoes"
+   ]
+  },
+  {
+   "a": "cheesy-buffalo-chicken-cheesesteaks",
+   "b": "loaded-baked-potato-soup-with-bacon",
+   "shared_count": 2,
+   "shared": [
+    "garlic powder",
+    "potatoes"
+   ]
+  },
+  {
+   "a": "cheesy-buffalo-chicken-cheesesteaks",
+   "b": "prep-bake-chicken-meatball-sandos",
+   "shared_count": 2,
+   "shared": [
+    "demi-baguette",
+    "mozzarella"
+   ]
+  },
+  {
+   "a": "cheesy-buffalo-chicken-cheesesteaks",
+   "b": "southwest-chicken-quesadillas",
+   "shared_count": 2,
+   "shared": [
+    "chicken breast",
+    "onion"
+   ]
+  },
+  {
+   "a": "cheesy-buffalo-chicken-cheesesteaks",
+   "b": "white-cheddar-crunch-burgers",
+   "shared_count": 2,
+   "shared": [
+    "onion",
+    "potatoes"
+   ]
+  },
+  {
+   "a": "cheesy-smashed-burgers",
+   "b": "cranberry-glazed-meatballs",
+   "shared_count": 2,
+   "shared": [
+    "ground beef",
+    "potatoes"
+   ]
+  },
+  {
+   "a": "cheesy-smashed-burgers",
+   "b": "mexican-inspired-chipotle-chicken-quesadillas",
+   "shared_count": 2,
+   "shared": [
+    "mayonnaise",
+    "onion"
+   ]
+  },
+  {
+   "a": "chicken-parm-meatballs-with-cheesy-bread",
+   "b": "pepperoni-caramelized-onion-pitza-bar",
+   "shared_count": 2,
+   "shared": [
+    "marinara",
+    "mozzarella"
+   ]
+  },
+  {
+   "a": "chicken-penne-al-limone",
+   "b": "creamy-sun-dried-tomato-chicken-pasta",
+   "shared_count": 2,
+   "shared": [
+    "cream sauce base",
+    "parmesan"
+   ]
+  },
+  {
+   "a": "cranberry-glazed-meatballs",
+   "b": "creamy-sun-dried-tomato-chicken-pasta",
+   "shared_count": 2,
+   "shared": [
+    "chicken stock concentrate",
+    "garlic powder"
+   ]
+  },
+  {
+   "a": "cranberry-glazed-meatballs",
+   "b": "italian-chicken-over-lemony-spaghetti",
+   "shared_count": 2,
+   "shared": [
+    "chicken stock concentrate",
+    "sour cream"
+   ]
+  },
+  {
+   "a": "cranberry-glazed-meatballs",
+   "b": "pepperoni-caramelized-onion-pitza-bar",
+   "shared_count": 2,
+   "shared": [
+    "carrots",
+    "garlic powder"
+   ]
+  },
+  {
+   "a": "cranberry-glazed-meatballs",
+   "b": "white-cheddar-crunch-burgers",
+   "shared_count": 2,
+   "shared": [
+    "ground beef",
+    "potatoes"
+   ]
+  },
+  {
+   "a": "firehouse-cheeseburgers",
+   "b": "pepperoni-caramelized-onion-pitza-bar",
+   "shared_count": 2,
+   "shared": [
+    "garlic powder",
+    "ranch dressing"
+   ]
+  },
+  {
+   "a": "italian-chicken-over-lemony-spaghetti",
+   "b": "loaded-baked-potato-soup-with-bacon",
+   "shared_count": 2,
+   "shared": [
+    "chicken stock concentrate",
+    "sour cream"
+   ]
+  },
+  {
+   "a": "loaded-baked-potato-soup-with-bacon",
+   "b": "mexican-inspired-chipotle-chicken-quesadillas",
+   "shared_count": 2,
+   "shared": [
+    "mexican cheese blend",
+    "sour cream"
+   ]
+  },
+  {
+   "a": "loaded-baked-potato-soup-with-bacon",
+   "b": "southwest-chicken-quesadillas",
+   "shared_count": 2,
+   "shared": [
+    "mexican cheese blend",
+    "scallions"
+   ]
+  },
+  {
+   "a": "loaded-baked-potato-soup-with-bacon",
+   "b": "white-cheddar-crunch-burgers",
+   "shared_count": 2,
+   "shared": [
+    "potatoes",
+    "white cheddar cheese"
+   ]
+  },
+  {
+   "a": "air-fryer-chicken-parmesan-spaghetti",
+   "b": "chicken-penne-al-limone",
+   "shared_count": 1,
+   "shared": [
+    "parmesan"
+   ]
+  },
+  {
+   "a": "air-fryer-chicken-parmesan-spaghetti",
+   "b": "mexican-inspired-chipotle-chicken-quesadillas",
+   "shared_count": 1,
+   "shared": [
+    "sour cream"
+   ]
+  },
+  {
+   "a": "arepas-domplines-puerto-rico",
+   "b": "chicken-taco-soup",
+   "shared_count": 1,
+   "shared": [
+    "water"
+   ]
+  },
+  {
+   "a": "carne-guisada",
+   "b": "chicken-taco-soup",
+   "shared_count": 1,
+   "shared": [
+    "bouillon"
+   ]
+  },
+  {
+   "a": "carne-guisada",
+   "b": "cranberry-glazed-meatballs",
+   "shared_count": 1,
+   "shared": [
+    "potatoes"
+   ]
+  },
+  {
+   "a": "carne-guisada",
+   "b": "firehouse-cheeseburgers",
+   "shared_count": 1,
+   "shared": [
+    "potatoes"
+   ]
+  },
+  {
+   "a": "carne-guisada",
+   "b": "loaded-baked-potato-soup-with-bacon",
+   "shared_count": 1,
+   "shared": [
+    "potatoes"
+   ]
+  },
+  {
+   "a": "carne-guisada",
+   "b": "mexican-inspired-chipotle-chicken-quesadillas",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "carne-guisada",
+   "b": "one-pot-mexicali-black-bean-soup",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "carne-guisada",
+   "b": "southwest-chicken-quesadillas",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "carrot-cake",
+   "b": "cranberry-glazed-meatballs",
+   "shared_count": 1,
+   "shared": [
+    "carrots"
+   ]
+  },
+  {
+   "a": "carrot-cake",
+   "b": "pepperoni-caramelized-onion-pitza-bar",
+   "shared_count": 1,
+   "shared": [
+    "carrots"
+   ]
+  },
+  {
+   "a": "cheesy-buffalo-chicken-cheesesteaks",
+   "b": "chicken-parm-meatballs-with-cheesy-bread",
+   "shared_count": 1,
+   "shared": [
+    "mozzarella"
+   ]
+  },
+  {
+   "a": "cheesy-buffalo-chicken-cheesesteaks",
+   "b": "chicken-penne-al-limone",
+   "shared_count": 1,
+   "shared": [
+    "chicken breast"
+   ]
+  },
+  {
+   "a": "cheesy-buffalo-chicken-cheesesteaks",
+   "b": "creamy-sun-dried-tomato-chicken-pasta",
+   "shared_count": 1,
+   "shared": [
+    "garlic powder"
+   ]
+  },
+  {
+   "a": "cheesy-buffalo-chicken-cheesesteaks",
+   "b": "mexican-inspired-chipotle-chicken-quesadillas",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "cheesy-buffalo-chicken-cheesesteaks",
+   "b": "one-pot-mexicali-black-bean-soup",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "cheesy-smashed-burgers",
+   "b": "chicken-parm-meatballs-with-cheesy-bread",
+   "shared_count": 1,
+   "shared": [
+    "mayonnaise"
+   ]
+  },
+  {
+   "a": "cheesy-smashed-burgers",
+   "b": "loaded-baked-potato-soup-with-bacon",
+   "shared_count": 1,
+   "shared": [
+    "potatoes"
+   ]
+  },
+  {
+   "a": "cheesy-smashed-burgers",
+   "b": "one-pot-mexicali-black-bean-soup",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "cheesy-smashed-burgers",
+   "b": "pepperoni-caramelized-onion-pitza-bar",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "cheesy-smashed-burgers",
+   "b": "prep-bake-chicken-meatball-sandos",
+   "shared_count": 1,
+   "shared": [
+    "dijon"
+   ]
+  },
+  {
+   "a": "cheesy-smashed-burgers",
+   "b": "southwest-chicken-quesadillas",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "chicken-parm-meatballs-with-cheesy-bread",
+   "b": "cranberry-glazed-meatballs",
+   "shared_count": 1,
+   "shared": [
+    "panko"
+   ]
+  },
+  {
+   "a": "chicken-parm-meatballs-with-cheesy-bread",
+   "b": "italian-chicken-over-lemony-spaghetti",
+   "shared_count": 1,
+   "shared": [
+    "italian seasoning"
+   ]
+  },
+  {
+   "a": "chicken-parm-meatballs-with-cheesy-bread",
+   "b": "mexican-inspired-chipotle-chicken-quesadillas",
+   "shared_count": 1,
+   "shared": [
+    "mayonnaise"
+   ]
+  },
+  {
+   "a": "chicken-penne-al-limone",
+   "b": "loaded-baked-potato-soup-with-bacon",
+   "shared_count": 1,
+   "shared": [
+    "cream sauce base"
+   ]
+  },
+  {
+   "a": "chicken-penne-al-limone",
+   "b": "southwest-chicken-quesadillas",
+   "shared_count": 1,
+   "shared": [
+    "chicken breast"
+   ]
+  },
+  {
+   "a": "cranberry-glazed-meatballs",
+   "b": "mexican-inspired-chipotle-chicken-quesadillas",
+   "shared_count": 1,
+   "shared": [
+    "sour cream"
+   ]
+  },
+  {
+   "a": "cranberry-glazed-meatballs",
+   "b": "prep-bake-chicken-meatball-sandos",
+   "shared_count": 1,
+   "shared": [
+    "panko"
+   ]
+  },
+  {
+   "a": "creamy-sun-dried-tomato-chicken-pasta",
+   "b": "firehouse-cheeseburgers",
+   "shared_count": 1,
+   "shared": [
+    "garlic powder"
+   ]
+  },
+  {
+   "a": "creamy-sun-dried-tomato-chicken-pasta",
+   "b": "one-pot-mexicali-black-bean-soup",
+   "shared_count": 1,
+   "shared": [
+    "scallions"
+   ]
+  },
+  {
+   "a": "creamy-sun-dried-tomato-chicken-pasta",
+   "b": "pepperoni-caramelized-onion-pitza-bar",
+   "shared_count": 1,
+   "shared": [
+    "garlic powder"
+   ]
+  },
+  {
+   "a": "creamy-sun-dried-tomato-chicken-pasta",
+   "b": "southwest-chicken-quesadillas",
+   "shared_count": 1,
+   "shared": [
+    "scallions"
+   ]
+  },
+  {
+   "a": "firehouse-cheeseburgers",
+   "b": "italian-chicken-over-lemony-spaghetti",
+   "shared_count": 1,
+   "shared": [
+    "sour cream"
+   ]
+  },
+  {
+   "a": "firehouse-cheeseburgers",
+   "b": "mexican-inspired-chipotle-chicken-quesadillas",
+   "shared_count": 1,
+   "shared": [
+    "sour cream"
+   ]
+  },
+  {
+   "a": "italian-chicken-over-lemony-spaghetti",
+   "b": "mexican-inspired-chipotle-chicken-quesadillas",
+   "shared_count": 1,
+   "shared": [
+    "sour cream"
+   ]
+  },
+  {
+   "a": "italian-chicken-over-lemony-spaghetti",
+   "b": "pepperoni-caramelized-onion-pitza-bar",
+   "shared_count": 1,
+   "shared": [
+    "chili flakes"
+   ]
+  },
+  {
+   "a": "italian-chicken-over-lemony-spaghetti",
+   "b": "prep-bake-chicken-meatball-sandos",
+   "shared_count": 1,
+   "shared": [
+    "chili flakes"
+   ]
+  },
+  {
+   "a": "loaded-baked-potato-soup-with-bacon",
+   "b": "one-pot-mexicali-black-bean-soup",
+   "shared_count": 1,
+   "shared": [
+    "scallions"
+   ]
+  },
+  {
+   "a": "loaded-baked-potato-soup-with-bacon",
+   "b": "pepperoni-caramelized-onion-pitza-bar",
+   "shared_count": 1,
+   "shared": [
+    "garlic powder"
+   ]
+  },
+  {
+   "a": "mexican-inspired-chipotle-chicken-quesadillas",
+   "b": "one-pot-mexicali-black-bean-soup",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "mexican-inspired-chipotle-chicken-quesadillas",
+   "b": "pepperoni-caramelized-onion-pitza-bar",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "mexican-inspired-chipotle-chicken-quesadillas",
+   "b": "prep-bake-chicken-meatball-sandos",
+   "shared_count": 1,
+   "shared": [
+    "vinegar"
+   ]
+  },
+  {
+   "a": "mexican-inspired-chipotle-chicken-quesadillas",
+   "b": "white-cheddar-crunch-burgers",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "one-pot-mexicali-black-bean-soup",
+   "b": "pepperoni-caramelized-onion-pitza-bar",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "one-pot-mexicali-black-bean-soup",
+   "b": "white-cheddar-crunch-burgers",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "pepperoni-caramelized-onion-pitza-bar",
+   "b": "southwest-chicken-quesadillas",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "pepperoni-caramelized-onion-pitza-bar",
+   "b": "white-cheddar-crunch-burgers",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  },
+  {
+   "a": "southwest-chicken-quesadillas",
+   "b": "white-cheddar-crunch-burgers",
+   "shared_count": 1,
+   "shared": [
+    "onion"
+   ]
+  }
+ ]
+}
