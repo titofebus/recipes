@@ -12,3 +12,5 @@ Every ingredient buy for this recipe collection gets a dated entry here. This lo
 Format: date, item, amount bought, for which recipe or week, and a note when it runs out.
 
 <!-- Kueue adds an entry per shopping trip. Tito can also mark items used up here via Kueue. -->
+
+- Dec 28, 2026: Goodles mac and cheese, bought recently by Kianna (amount not specified). Household liked it, it replaces Kraft mac and cheese going forward.

@@ -10,6 +10,7 @@ Default: 3 dinners per week, 2 servings each.
 
 ## Walmart buying preferences (Kianna, via Benny, Dec 28, 2026)
 In her words: "he can look through my past orders to see the type of ingredients that I usually buy. I'm pretty specific with like brands and stuff. So if I already bought one of the ingredients that is needed, try to keep the same one, but if something else is like cheaper but still has good reviews, you can purchase it, but make sure it always has good reviews."
+- Brand switch (Kianna, Dec 28, 2026): Goodles mac and cheese replaces Kraft mac and cheese going forward. In her words: "I recently bought some goodles mac and cheese and we liked them so we will switch to those instead of the Kraft mac and cheese just fyi."
 - Recipe shopping runs on Kianna's Walmart account.
 - Check her past Walmart orders first for the brands she usually buys. If she has bought an ingredient before, buy that same item.
 - A cheaper alternative is allowed only when it still has good reviews. Good reviews are a hard requirement, always.
