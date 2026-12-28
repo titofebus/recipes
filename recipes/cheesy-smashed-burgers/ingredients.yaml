@@ -1,0 +1,61 @@
+recipe: cheesy-smashed-burgers
+title: "Cheesy Smashed Burgers with Old Bay Fries, Caramelized Onion & Special Sauce"
+servings_default: 2
+time_minutes: 35
+calories_per_serving: 1040
+protein_g_per_serving: 44
+ingredients:
+  - name: ground beef
+    amount_2p: 10
+    unit: oz
+    category: protein
+    perishable: true
+  - name: potatoes
+    amount_2p: 5
+    unit: count
+    category: produce
+    perishable: true
+  - name: onion
+    amount_2p: 1
+    unit: count
+    category: produce
+    perishable: true
+  - name: potato buns
+    amount_2p: 2
+    unit: count
+    category: bakery
+    perishable: true
+  - name: white cheddar cheese, shredded
+    amount_2p: 0.5
+    unit: cup
+    category: dairy
+    perishable: true
+  - name: Old Bay Seasoning
+    amount_2p: 1
+    unit: tbsp
+    category: pantry
+    perishable: false
+  - name: Dijon mustard
+    amount_2p: 2
+    unit: tsp
+    category: pantry
+    perishable: false
+  - name: ketchup
+    amount_2p: 1
+    unit: count_as_printed_on_card
+    category: pantry
+    perishable: false
+  - name: mayonnaise
+    amount_2p: 2
+    unit: tbsp
+    category: pantry
+    perishable: false
+pantry:
+  - black pepper
+  - kosher salt
+  - sugar
+  - cooking oil
+allergens:
+  - milk
+  - wheat
+  - eggs
