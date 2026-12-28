@@ -7,10 +7,10 @@ ingredients:
     canonical: ground beef
     amount: null
     note: 93% lean / 7% fat; Kianna said "98% with 7% something like that", then confirmed in her words, "Yes, 93/7 is right", Dec 28, 2026
-  - name: taco seasoning
+  - name: McCormick Original Taco Seasoning Mix
     canonical: taco seasoning
     amount: null
-    note: "Mixed with milk, per Benny, Dec 28, 2026. Brand per Kianna, same day, in her words: 'I'm pretty sure it's McCormick brand for that seasoning' (recorded with her qualifier)"
+    note: "Mixed with milk, per Benny, Dec 28, 2026. Settled by Kianna, same day, in her words: 'Okay, then you can do the McCormick Original Taco Seasoning Mix because I can't find the one that I was talking about.'"
   - name: milk
     canonical: milk
     amount: null
