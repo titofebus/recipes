@@ -19,7 +19,7 @@ In her words: "he can look through my past orders to see the type of ingredients
 
 ## Cheese bag sizing (Kianna, Dec 28, 2026)
 
-Her words: "if more than one recipe that we pick for that week needs the same cheeses, then you can get a bigger bag, but if it's only one recipe, then you should get a smaller bag of cheese so we don't waste it." Bigger bag only when two or more of the week's recipes share the cheese; smaller bag when just one does.
+Her words: "if more than one recipe that we pick for that week needs the same cheeses, then you can get a bigger bag, but if it's only one recipe, then you should get a smaller bag of cheese so we don't waste it." Bigger bag only when two or more of the week's recipes share the cheese; smaller bag when just one does. Tito's refinement (Dec 28, 2026): if the small bag is enough for both recipes, get the small one; never buy the big bag when the small one covers the week's need.
 
 ## How Kueue picks a week
 1. Pick 3 recipes that share perishables (same herb, citrus, dairy, veg, or protein family). See `planning/ingredient-similarity.md` for the clusters.
