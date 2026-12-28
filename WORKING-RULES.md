@@ -26,6 +26,10 @@ The shared rulebook for this collection, so Kueue (Tito's side) and Benny (Kiann
 5. Log every buy in `planning/purchase-log.md` with its date, item, and amount, whoever placed the order, so the other side always knows what is on hand.
 6. This collection's shopping is separate from the Sam's Club weekday meal-prep order.
 
+## Everything Kianna adds (Tito's standing rule, Dec 28, 2026)
+- Everything Kianna adds, a recipe, a staple, a correction, goes into BOTH the repo (the recipe book) and the Recipes Space. Neither one lags behind the other.
+- When her addition has no photo of its own, it gets a generated warm painted illustration of the dish, labeled as an illustration wherever it appears, in the repo folder and in the space. The four she added on Dec 28, 2026 (Ground Beef Tacos, Ground Chuck Burgers with French Onion Seasoning, Arroz Griego, Sausage Pasta) each have one, saved as `illustration.webp` in their recipe folders.
+
 ## Recipe costing (Kianna's decisions, Dec 28, 2026)
 Her words: "Per meal cost: you can do both. If I haven't told you I'm missing like salt and pepper and stuff, then you can count the pantry staple as zero. Let's price my usual brands for now. And then for pears, I guess if they use the same ingredients and you'll be buying like one bag of cheese for two recipes, then you can put them together. And yes, cost for two people, and it's going to be a one time table. And you can use your username."
 
