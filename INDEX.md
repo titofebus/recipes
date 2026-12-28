@@ -11,3 +11,4 @@
 | Pepperoni & Caramelized Onion Pitza Bar | 25 min | Pepperoni | marinara, mozzarella, onion, carrot, garlic powder | Verified Dec 28, 2026 |
 | Firehouse Cheeseburgers | 35 min | Ground beef | potatoes, potato buns, sour cream, garlic powder, hot sauce, crispy fried onions, ranch dressing | Verified Dec 28, 2026 |
 | Chicken Penne al Limone | 20 min | Chicken breast | cream sauce base, Parmesan, lemon, zucchini, parsley | Verified Dec 28, 2026 |
+| Italian Chicken over Lemony Spaghetti | 30 min | Chicken cutlets | zucchini, lemon, Parmesan, Italian seasoning, chili flakes, sour cream | Verified Dec 28, 2026 |
