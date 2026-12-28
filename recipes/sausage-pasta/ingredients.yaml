@@ -1,0 +1,44 @@
+recipe: Sausage Pasta (Kianna)
+source: Kianna, text via Benny, Dec 28, 2026 (no photo original)
+servings: null
+ingredients:
+  - name: Sausage
+    canonical: sausage
+    amount: 2 Packages
+    note: Type not stated in the original. Flagged, not invented.
+  - name: onion
+    canonical: onion
+    amount: 1/2
+    note: 'Line reads "Sauté 1/2 onion", the only prep action in the list'
+  - name: minced garlic
+    canonical: garlic
+    amount: 1 Tablespoon
+  - name: Chicken Broth
+    canonical: chicken broth
+    amount: 2 1/2 cups
+  - name: Whipping Cream
+    canonical: whipping cream
+    amount: '1/2'
+    note: No unit stated in the original. Flagged, not invented.
+  - name: fire roasted tomatoes
+    canonical: tomatoes
+    amount: 1 Can
+  - name: Salt & Pepper
+    canonical: salt and pepper
+    amount: to liking
+  - name: Seasoned Salt
+    canonical: seasoned salt
+    amount: null
+    note: No amount stated in the original.
+  - name: pasta
+    canonical: pasta
+    amount: 1 box
+    note: 'Line reads "Add a box of pasta". Type and box size not stated. Flagged, not invented.'
+  - name: Cheddar Cheese
+    canonical: cheddar
+    amount: 2 Cups
+flags:
+  - Sausage type not stated.
+  - Whipping cream unit not stated.
+  - Pasta type and box size not stated.
+  - No numbered steps, servings, or times in the original.

@@ -25,3 +25,4 @@
 | Ground Beef Tacos (Kianna staple) | Not recorded | Ground beef (lean), taco seasoning | taco seasoning | Staple note from Kianna, Dec 28, 2026; no amounts or steps given yet |
 | Ground Chuck Burgers with French Onion Seasoning (Kianna staple) | Not recorded | Ground chuck (lean) | bakery brioche bread, French onion powder seasoning | Staple note from Kianna, Dec 28, 2026; no amounts or steps given yet |
 | Arroz Griego (Kianna) | Not stated on original | Bacon, rice | beef consomme, french onion, cubanelle pepper, cubito de res | Kianna recipe in Spanish, verbatim, Dec 28, 2026; rice amount not stated, flagged |
+| Sausage Pasta (Kianna) | Not stated on original | Sausage (2 packages), pasta (1 box) | chicken broth, whipping cream, fire roasted tomatoes, cheddar | Kianna recipe verbatim, Dec 28, 2026; sausage type, cream unit, and pasta type/size not stated, flagged |
