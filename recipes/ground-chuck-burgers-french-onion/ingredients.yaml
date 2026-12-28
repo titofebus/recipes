@@ -14,5 +14,10 @@ ingredients:
   - name: French onion powder seasoning
     canonical: french onion seasoning
     amount: null
+    note: "Lipton onion soup powder, per Benny's summary of Kianna's specifics, Dec 28, 2026"
+  - name: Kraft cheddar slices
+    canonical: cheddar
+    amount: null
+    note: 'Added by Kianna correction, Dec 28, 2026, in her words: "No, so the cheddar slices I get is like a Kraft, like cheese slices, for that specifically."' 
 notes:
   - Only ingredients Kianna named are listed. No amounts, toppings, times, or steps were given, so none are recorded.
