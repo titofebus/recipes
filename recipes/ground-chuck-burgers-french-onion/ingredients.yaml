@@ -6,7 +6,7 @@ ingredients:
   - name: ground chuck
     canonical: ground beef
     amount: null
-    note: lean; Kianna said "98% with 7% something like that"; Benny's read is 93% lean / 7% fat, confirmation pending
+    note: 93% lean / 7% fat; Kianna said "98% with 7% something like that", then confirmed in her words, "Yes, 93/7 is right", Dec 28, 2026
   - name: bakery brioche bread
     canonical: buns
     amount: null

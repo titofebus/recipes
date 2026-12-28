@@ -6,11 +6,11 @@ Source: Kianna's staple notes, relayed through Benny, Dec 28, 2026. This is a ho
 
 "Then the ground chuck is also a staple because I use the bakery brioche bread and the French onion powder thing for the seasonings."
 
-On the meat, her add-on: "Oh, and make sure it's like 98% with 7% something like that. You know." Benny's read is lean ground chuck, 93% lean / 7% fat. Confirmation of the exact ratio is pending; her wording is kept as said. (A brief lock-in on Dec 28, 2026 was reverted the same day when Benny corrected that the confirmation was crossed wording.)
+On the meat, her add-on: "Oh, and make sure it's like 98% with 7% something like that. You know." Kianna confirmed it herself on Dec 28, 2026, in her words: "Yes, 93/7 is right." The chuck is 93% lean / 7% fat.
 
 ## Ingredients (as stated)
 
-- Ground chuck, lean (see the ratio note above)
+- Ground chuck, 93% lean / 7% fat
 - Bakery brioche bread (buns)
 - French onion powder seasoning
 

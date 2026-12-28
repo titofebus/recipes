@@ -9,7 +9,7 @@ Source of truth: `recipes/ground-beef-tacos/recipe.md` and `ingredients.yaml` in
 
 ## Facts
 - This is a staple note from Kianna (Dec 28, 2026), not a written recipe card. Only what she stated is recorded: ground beef plus taco seasoning.
-- The beef is lean. Kianna's words: "98% with 7% something like that." Benny's read is 93% lean / 7% fat; confirmation pending, do not state the ratio as settled.
+- The beef is 93% lean / 7% fat. Kianna first said "98% with 7% something like that", then confirmed in her words: "Yes, 93/7 is right" (Dec 28, 2026).
 - No amounts, servings, times, or steps exist yet. Never invent them; ask Kianna or Tito.
 
 ## Shopping
