@@ -1,0 +1,71 @@
+recipe: mexican-inspired-chipotle-chicken-quesadillas
+title: "Mexican-Inspired Chipotle Chicken Quesadillas with Chicken Thighs, Corn Tortillas, Pickled Cabbage & Creamy Salsa"
+servings_default: 2
+time_minutes: 35
+calories_per_serving: 840
+protein_g_per_serving: 47
+ingredients:
+  - name: chicken thighs
+    amount_2p: 10
+    unit: oz
+    category: protein
+    perishable: true
+  - name: shredded red cabbage
+    amount_2p: 4
+    unit: oz
+    category: produce
+    perishable: true
+  - name: Mexican cheese blend
+    amount_2p: 1
+    unit: cup
+    category: dairy
+    perishable: true
+  - name: corn tortillas
+    amount_2p: 6
+    unit: count
+    category: bakery
+    perishable: true
+  - name: onion
+    amount_2p: 1
+    unit: count
+    category: produce
+    perishable: true
+  - name: lime
+    amount_2p: 1
+    unit: count
+    category: produce
+    perishable: true
+  - name: cilantro
+    amount_2p: 0.25
+    unit: oz
+    category: produce
+    perishable: true
+  - name: sour cream
+    amount_2p: 1.5
+    unit: tbsp
+    amount_4p_as_printed: "6 tbsp"
+    category: dairy
+    perishable: true
+  - name: chipotle puree
+    amount_2p: 2
+    unit: oz
+    category: pantry
+    perishable: false
+  - name: white wine vinegar
+    amount_2p: 5
+    unit: tsp
+    category: pantry
+    perishable: false
+  - name: mayonnaise
+    amount_2p: 2
+    unit: tbsp
+    category: pantry
+    perishable: false
+pantry:
+  - kosher salt
+  - sugar
+  - cooking oil
+  - black pepper
+allergens:
+  - milk
+  - eggs
