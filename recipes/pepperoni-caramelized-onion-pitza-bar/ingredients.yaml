@@ -1,0 +1,67 @@
+recipe: pepperoni-caramelized-onion-pitza-bar
+title: "Pepperoni & Caramelized Onion Pitza Bar"
+servings_default: 2
+time_minutes: 25
+calories_per_serving: 1180
+protein_g_per_serving: 38
+ingredients:
+  - name: pepperoni
+    amount_2p: 3.5
+    unit: oz
+    category: protein
+    perishable: true
+  - name: pitas
+    amount_2p: 4
+    unit: count
+    category: bakery
+    perishable: true
+  - name: mozzarella cheese
+    amount_2p: 1
+    unit: cup
+    category: dairy
+    perishable: true
+  - name: marinara sauce
+    amount_2p: 5
+    unit: oz
+    category: pantry_jarred
+    perishable: true
+  - name: carrot
+    amount_2p: 6
+    unit: oz
+    category: produce
+    perishable: true
+  - name: onion
+    amount_2p: 1
+    unit: count
+    category: produce
+    perishable: true
+  - name: long green pepper
+    amount_2p: 1
+    unit: count
+    category: produce
+    perishable: true
+  - name: buttermilk ranch dressing
+    amount_2p: 1.5
+    unit: oz
+    category: pantry
+    perishable: false
+  - name: garlic powder
+    amount_2p: 2
+    unit: tsp
+    category: pantry
+    perishable: false
+  - name: chili flakes
+    amount_2p: 1
+    unit: tsp
+    category: pantry
+    perishable: false
+pantry:
+  - kosher salt
+  - sugar
+  - cooking oil
+  - black pepper
+allergens:
+  - eggs
+  - milk
+  - sesame
+  - wheat
