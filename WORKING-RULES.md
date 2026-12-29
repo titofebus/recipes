@@ -49,7 +49,7 @@ In practice:
 - GitHub: Benny uses his own username for repo work; Kueue invites it when it exists.
 
 ## Who does what
-- Kueue: keeps the repo, transcribes and audits new recipes, plans weeks, builds merged shopping lists, keeps the purchase log current, and places the Walmart orders. Ordering runs through the Walmart account connected on Tito's side on Dec 28, 2026, which is Kianna's account, shared with Tito, so Kueue orders directly and Benny does not need to be asked. Tito approves each order at checkout.
+- Kueue: keeps the repo, transcribes and audits new recipes, plans weeks, builds merged shopping lists, keeps the purchase log current, and places the Walmart orders. Ordering runs through the Walmart account connected on Tito's side on Dec 28, 2026, which is Kianna's account, shared with Tito, so Kueue orders directly and Benny does not need to be asked for access. Kianna approves each order (her decision, Dec 28, 2026, in her words: "No, I approve each order"): Kueue builds the cart, sends the order summary through Benny, and places the order only after Kianna approves it.
 - Benny: passes Kianna's recipes, preferences, and corrections to the repo, and flags anything on his side that changes them.
 - The third cost number is called "Servings from one checkout" (cards read "Makes N servings"): how many servings the full packages in one recipe's checkout can cook before something runs out, with the limiting ingredient named.
 - Either side can flag a recipe file that looks wrong against its photo. The fix and the note about it go in the repo.
