@@ -182,3 +182,34 @@ Prices: Walmart delivery to Kianna's house (), searched Dec 28, 2026 via Walmart
 - Old Bay seasoning — not found for delivery Dec 28, 2026.
 - Ground chuck 93/7 — search returned 93/7 ground beef tray; priced at that.
 - All SUB items flagged in ingredient table notes.
+
+## Servings from one checkout (added by Kueue, Dec 28, 2026)
+
+Computed by Kueue from Benny's package sizes above and the per-recipe amounts in each recipe's ingredients.yaml, while Benny's combined update was still pending. Estimates, with assumptions: pantry staples never limit (Kianna's rule, assumed on hand); shredded cheese 1 cup = 4 oz; meat trays at the small end of their weight range (cutlets 1.1 lb, chicken breast 3 lb); produce sold per each is bought in the recipe's count, so one onion means one onion; a 5 lb bag of russets is about 10 potatoes.
+
+| Recipe | Servings from one checkout | Limited by | One add-on unlock |
+|---|---|---|---|
+| Air Fryer Chicken Parmesan & Spaghetti | 2 | chicken cutlets (tray) | +1 cutlet tray, then the marinara jar caps at 3 |
+| Arepas (Domplines) Puerto Rico | batch as written | yield not stated in the original | |
+| Arroz Griego | batch as written | servings not stated | |
+| Bizcocho de Zanahoria (Carrot Cake) | 35 cupcakes, as written | stated on the original | |
+| Carne Guisada | batch as written | servings not stated in the original | |
+| Cheesy Buffalo Chicken Cheesesteaks | 2 | demi-baguettes (2 ct pack) | +baguettes and 1 onion, then potatoes cap at 4 |
+| Cheesy Smashed Burgers | 2 | onion (1 bought) | +1 onion (about $0.81), then beef caps at 3 |
+| Chicken Parm Meatballs with Cheesy Bread | 3 | ground chicken and marinara together | +1 lb ground chicken and 1 jar marinara, then baby lettuce |
+| Chicken Penne al Limone | 2 | zucchini and lemon (1 each) | +1 zucchini and 1 lemon, then penne caps at 5 |
+| Chicken Taco Soup | batch as written | servings not stated | |
+| Cranberry-Glazed Meatballs | 3 | ground beef (1 lb tray) | +1 lb beef, then carrots cap at 7 |
+| Creamy Sun-Dried Tomato & Chicken Pasta | 2 | chicken cutlets (tray) | +1 cutlet tray, then rigatoni caps at 5 |
+| Firehouse Cheeseburgers | 3 | ground beef (1 lb tray) | +1 lb beef; buns and potatoes already cover up to 8 |
+| Ground Chuck Burgers (staple) | about 3 | ground chuck (the costed 1 lb tray) | based on Benny's costing assumption; recipe amounts not stated |
+| Italian Chicken over Lemony Spaghetti | 2 | cutlets, zucchini, lemon | +tray, zucchini and lemon, then spaghetti caps at 5 |
+| Loaded Baked Potato Soup with Bacon | 6 | scallions (1 bunch) | +1 bunch scallions, then bacon, cream and cheddar cap at 8 |
+| Mexican-Inspired Chipotle Chicken Quesadillas | 2 | onion and lime (1 each) | +1 onion and 1 lime, then cheese and cabbage cap at 8 |
+| One-Pot Mexicali Black Bean Soup | 2 | black beans (1 can) and onion | +1 can beans and 1 onion, then scallions cap at 4 |
+| Pepperoni & Caramelized Onion Pitza Bar | 2 | pitas (4 ct, 2 per serving), onion, pepper | +pitas, onion and pepper, then pepperoni caps at 3 |
+| Prep & Bake Chicken Meatball Sandos | 2 | demi-baguettes (2 ct pack) | +1 baguette pack, then ground chicken caps at 3 |
+| Sausage Pasta | batch as written | servings not stated | |
+| Southwest Chicken Quesadillas | 2 | tomato, onion, lime (1 each) | +tomato, onion and lime, then scallions cap at 6 |
+| Taco Tuesday (staple) | about 3 | ground beef (the costed 1 lb tray) | based on Benny's costing assumption; recipe amounts not stated |
+| White Cheddar Crunch Burgers | 2 | onion (1 bought) | +1 onion, then beef caps at 3 |
