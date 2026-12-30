@@ -4,8 +4,8 @@ servings: null
 ingredients:
   - name: Sausage
     canonical: sausage
-    amount: 2 Packages
-    note: "Type not stated in the original. Her usual per her Walmart history (at her direction, via Benny): Hillshire Farm Smoked Sausage Rope, 14 oz"
+    amount: 1 Package
+    note: "Original text says 2 Packages; Kianna corrected it Dec 29, 2026, in her words: 'So I only need one smoked sausage for the sausage pasta so fix that in the recipes and remember that every time that you um are going to shop for that.' Shop 1 package, standing rule. Type not stated in the original. Her usual per her Walmart history (at her direction, via Benny): Hillshire Farm Smoked Sausage Rope, 14 oz"
   - name: onion
     canonical: onion
     amount: 1/2
@@ -41,6 +41,7 @@ ingredients:
     amount: 2 Cups
     note: "Her usual per her Walmart history: Great Value cheddar"
 flags:
+  - Sausage amount corrected by Kianna Dec 29, 2026: shop 1 package, not the 2 Packages her original text says. Original left unchanged.
   - Sausage type not stated in the recipe; usual identified from her Walmart history.
   - Whipping cream unit not stated; 1/2 cup is Benny's working read, pending her correction.
   - Pasta type and box size not stated in the recipe; usuals identified from her Walmart history.

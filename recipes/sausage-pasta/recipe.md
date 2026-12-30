@@ -21,6 +21,12 @@ Kianna's follow-up, in her words: "you can check on my history purchase and youl
 
 These are her usual products per her history, not words from the recipe itself; the original above is unchanged. Seasoned Salt amount is still unstated.
 
+## Kianna's correction (Dec 29, 2026)
+
+In her words: "So I only need one smoked sausage for the sausage pasta so fix that in the recipes and remember that every time that you um are going to shop for that."
+
+The recipe is shopped with ONE package of smoked sausage, not two. Her original text below still reads "2 Packages of Sausage" because the original is never rewritten; this correction governs shopping from Dec 29, 2026 on, as a standing rule. Benny's Dec 28, 2026 costing used 2 packages; the pair totals drop by one package ($4.67 at Dec 29, 2026 prices) at the next costing pass.
+
 ## Original (verbatim)
 
 Sausage Pasta
