@@ -21,7 +21,7 @@ The single canonical list of everything Kianna prefers for recipe shopping and c
 ## Switches and settled brands
 - Goodles mac and cheese replaces Kraft mac and cheese (Dec 28, 2026).
 - Bouillon: Knorr. Her usual is Knorr Bouillon Premium Roasted Chicken Flavor Base 11 oz. Never Wyler's cubes (Dec 29, 2026).
-- Taco seasoning for Taco Tuesday: McCormick Original Taco Seasoning Mix, mixed with milk.
+- Taco seasoning: McCormick Original Taco Seasoning Mix, for any recipe that calls for taco seasoning (mixed with milk for Taco Tuesday). Never Taco Bell brand; she struck a Taco Bell packet from the Dec 29, 2026 cart and restated the same day: "for the taco seasoning it's the McCormick taco seasoning. That we talked about yesterday."
 - Tortillas for Taco Tuesday: Mission Carb Balance flour tortillas.
 - Cheddar slices for her chuck burgers: Kraft slices. The onion seasoning is Lipton onion soup powder (Benny's summary of her specifics).
 
