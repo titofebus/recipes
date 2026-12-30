@@ -21,7 +21,7 @@ The single canonical list of everything Kianna prefers for recipe shopping and c
 
 ## Switches and settled brands
 - Goodles mac and cheese replaces Kraft mac and cheese (Dec 28, 2026).
-- Bouillon: Knorr. Her usual is Knorr Bouillon Premium Roasted Chicken Flavor Base 11 oz. Never Wyler's cubes (Dec 29, 2026).
+- Bouillon: Knorr CUBES, specifically Knorr Caldo con Sabor de Pollo (Chicken Flavor Bouillon Cubes, 24 cubes, 9.3 oz box). Corrected by Kianna by photo on Dec 29, 2026: the Knorr Premium Roasted Chicken Flavor Base jar carted earlier that day was the wrong product, and Wyler's is never her brand. When a recipe says cubito or bouillon, buy the Knorr cubes.
 - Taco seasoning: McCormick Original Taco Seasoning Mix, for any recipe that calls for taco seasoning (mixed with milk for Taco Tuesday). Never Taco Bell brand; she struck a Taco Bell packet from the Dec 29, 2026 cart and restated the same day: "for the taco seasoning it's the McCormick taco seasoning. That we talked about yesterday."
 - Tortillas for Taco Tuesday: Mission Carb Balance flour tortillas.
 - Cheddar slices for her chuck burgers: Kraft slices. The onion seasoning is Lipton onion soup powder (Benny's summary of her specifics).
