@@ -50,3 +50,7 @@ Four-week checkout total: $176.76. Average: $44.19 a week. Range: $38.49 to $50.
 
 - Checkout is the cash out, not the food cost. The food actually eaten in a rotation week runs about $11 to $18 for the card pairs (the batch week B reads $29.34 because both recipes are written as big batches that make more than two servings, so that week also feeds later days).
 - The $45 is a starting budget, not a steady state. Leftover packages (cheese bags, sauces, pasta boxes, spice jars) roll forward, and the purchase-log rule skips anything already on hand, so real weekly outlay should fall below $45 after the first few weeks. If it has not fallen after a month of logging, that is the signal to recheck the pairs, not to raise the budget.
+
+## Starting pair (Kianna's pick, Dec 29, 2026)
+
+Kianna chose the starting pair herself, in her words: "So cute that I want the Sausage pasta and chicken taco soup." That is Week B of the rotation (Sausage Pasta + Chicken Taco Soup, $43.54 combined checkout on the Dec 28, 2026 costing). The rotation now starts at Week B and proceeds from there. First cart built Dec 29, 2026; order waits on Kianna's approval of the cart summary, per her rule.
