@@ -18,6 +18,9 @@ The shared rulebook for this collection, so Kueue (Tito's side) and Benny (Kiann
 - Weeks are usually 3 meals. Group recipes that share perishables, using `planning/ingredient-similarity.md` and `planning/similarity.json`, and merge quantities into one shopping list.
 - Default servings are 2 for the card recipes, as printed. Karla's recipes have no serving count unless her original gives one.
 
+## Kianna's preferences
+- The single canonical list of everything Kianna prefers (ordering approval, brands, corrections, staples, pairings, breakfast/lunch/laundry usuals, her recipes as settled) is `planning/kianna-preferences.md`. Both sides work from it. Anything new she states gets added there first, then applied everywhere else.
+
 ## Shopping (the standing rules)
 1. Before buying anything, read `planning/purchase-log.md`.
 2. Anything bought within the last week is assumed to still be on hand. Skip it by default.
