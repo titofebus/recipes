@@ -12,6 +12,7 @@ Every ingredient buy for this recipe collection gets a dated entry here. This lo
 - At every checkout, ask Tito and Kianna about anything bought in a previous week that the new list would buy again: "Do you still have this from last week?" Their answer decides, not just the log.
 - At every checkout, give a keep-or-toss reminder for the perishables in the order: how long each one keeps (fridge, freezer, pantry) from the day it is received, so nothing gets thrown out too early or kept too long.
 - This log is the ledger: every buy gets its bought date, its received date, the amount, what it was for, and its keep-until guidance. When something is used up or tossed, note it here so the next checkout starts from truth.
+- Post-order watch (Tito, Dec 30, 2026): after an order is placed, check every few hours until delivery for change, unavailable-item, or substitution emails, and tell Tito as soon as one is caught. Never approve or reject a substitution without Tito or Kianna deciding.
 
 ## Entries
 Format: date bought, date received, item, amount bought, for which recipe or week, keep-until guidance, and a note when it is used up, runs out, or is tossed.
@@ -21,7 +22,7 @@ Format: date bought, date received, item, amount bought, for which recipe or wee
 - Dec 28, 2026: Goodles mac and cheese, bought recently by Kianna (amount not specified). Household liked it, it replaces Kraft mac and cheese going forward.
 
 ## Order Dec 29, 2026 (Walmart delivery, Kianna's account, approved by Kianna)
-Bought Dec 29, 2026, received Dec 30, 2026 (delivery window 10 AM to 12 PM). Estimated total $102.81 (items $92.28, tip $9.23, taxes included in the quote). For: Week B pair (Sausage Pasta + Chicken Taco Soup) plus breakfast/lunch extras and laundry, all as edited and approved by Kianna.
+Order number #2000158-61940701 (confirmation email to Kianna, Dec 29, 2026; temporary bank hold $109.35, final charge settles at delivery). Bought Dec 29, 2026, received Dec 30, 2026 (delivery window 10 AM to 12 PM). Estimated total $102.81 (items $92.28, tip $9.23, taxes included in the quote). For: Week B pair (Sausage Pasta + Chicken Taco Soup) plus breakfast/lunch extras and laundry, all as edited and approved by Kianna.
 
 Items, with keep-until guidance from the Dec 30 receipt date:
 - Hillshire Farm Smoked Sausage Rope 14 oz x1, $4.67, Sausage Pasta. Fridge unopened about 1 week (to about Jan 6, 2027); freeze for longer.
