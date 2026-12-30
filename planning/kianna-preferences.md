@@ -31,11 +31,12 @@ The single canonical list of everything Kianna prefers for recipe shopping and c
 
 ## Pairing rules (Dec 29, 2026, her words)
 "if he's going to buy bagels I usually like cinnamon raisin bagels and if you're going to buy bagels always include cream cheese. And if you're going to buy guava paste always include Ritz crackers. as well. I usually buy the pack of eight of the small little packs."
-- Bagels: Thomas' Cinnamon Raisin, never plain, and cream cheese always goes in the cart with them (Philadelphia Original 8 oz used Dec 29, 2026).
+- Bagels: Thomas' Cinnamon Raisin, never plain, and cream cheese always goes in the cart with them. Cream cheese in a tub (spread), never a block: Philadelphia Cream Cheese Spread Original 8 oz tub (her correction via Benny, Dec 29, 2026; the block first carted that day was swapped out).
 - Guava paste always pairs with Ritz crackers: RITZ Fresh Stacks Original, the box of 8 small snack packs.
 
 ## Breakfast usuals
-Quaker Maple Brown Sugar Instant Oatmeal; Honey Bunches of Oats Honey Roasted (her top cereal); Frosted Flakes; Cinnamon Toast Crunch; Cheerios; Great Value oats and pancake mix; Silk Vanilla Almond Milk 64 oz and Silk Unsweet Almond Milk 64 oz; Hormel Black Label Bacon; Jimmy Dean pork sausage roll; Land O'Lakes butter; Chobani Greek yogurt vanilla/strawberry; Thomas' bagels (cinnamon raisin, see pairings). Do NOT add eggs for her.
+Honey Bunches of Oats Honey Roasted is her cereal (her most purchased; Benny corrected Dec 29, 2026 that Frosted Flakes, Cinnamon Toast Crunch, and Cheerios have no purchases in her history: they were carted once that day at her "no cereals" prompt and she struck all three, so they are not usuals). Quaker Maple Brown Sugar Instant Oatmeal; Great Value oats and pancake mix; Silk Vanilla Almond Milk 64 oz and Silk Unsweet Almond Milk 64 oz; Hormel Black Label Bacon; Jimmy Dean pork sausage roll; Land O'Lakes butter; Chobani Greek yogurt vanilla/strawberry; Thomas' bagels (cinnamon raisin, see pairings). Do NOT add eggs for her.
+Dec 29, 2026 cart note: Kianna had the Silk Unsweet Almond Milk and the Quaker oatmeal removed from that day's cart (the unsweet milk also removed by Tito). Benny is confirming with her whether those removals are standing preference changes or just that cart; until she answers, they stay listed as usuals here.
 
 ## Lunch usuals
 Lunchables Turkey & Cheddar; Marketside sub rolls, brioche and hamburger buns; Wonder white, Nature's Own honey wheat, Sara Lee Artesano breads; Sargento sliced Colby Jack and Baby Swiss; Hellmann's mayo; Jif Extra Crunchy and Skippy Natural Creamy peanut butter; Goya guava paste (with Ritz, see pairings); Chef Boyardee Beefaroni; Goodles Cheddy Mac; Tyson crispy chicken strips, Great Value nuggets and fries; Hass avocado.
