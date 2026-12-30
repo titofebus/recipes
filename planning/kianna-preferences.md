@@ -7,6 +7,7 @@ The single canonical list of everything Kianna prefers for recipe shopping and c
 - She approves every order before it is placed, in her words: "No, I approve each order." Kueue builds the cart, sends the summary through Benny, and places the order only after she approves. Restated Dec 29, 2026: "Perfect just make sure he sends me the cart before completing the purchase."
 - She wants to SEE the actual cart, not just a written list (Dec 29, 2026): send a visual cart (photos, quantities, prices, totals) and, when she wants to trim, a simple numbered list she can strike items from by number.
 - Delivery to the house, free windows on her Walmart+ when available.
+- Delivery time: orders arrive after 9 to 10 AM, never early morning. In her words (Dec 29, 2026): "Also whenever Benny, I mean Q is going to order meals make sure they arrive after like 9 AM. Or like 10 AM." Standing rule: pick a window starting at 10 AM when one is free.
 
 ## Brand and buying rules
 - In her words: "he can look through my past orders to see the type of ingredients that I usually buy. I'm pretty specific with like brands and stuff. So if I already bought one of the ingredients that is needed, try to keep the same one, but if something else is like cheaper but still has good reviews, you can purchase it, but make sure it always has good reviews." Rebuy her usual item; a cheaper alternative only with good reviews, always.
