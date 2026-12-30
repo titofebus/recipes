@@ -22,7 +22,7 @@ Format: date bought, date received, item, amount bought, for which recipe or wee
 - Dec 28, 2026: Goodles mac and cheese, bought recently by Kianna (amount not specified). Household liked it, it replaces Kraft mac and cheese going forward.
 
 ## Order Dec 29, 2026 (Walmart delivery, Kianna's account, approved by Kianna)
-Order number #2000158-61940701 (confirmation email to Kianna, Dec 29, 2026; temporary bank hold $109.35, final charge settles at delivery). Bought Dec 29, 2026, received Dec 30, 2026 (delivery window 10 AM to 12 PM). Estimated total $102.81 (items $92.28, tip $9.23, taxes included in the quote). For: Week B pair (Sausage Pasta + Chicken Taco Soup) plus breakfast/lunch extras and laundry, all as edited and approved by Kianna.
+Order number #2000158-61940701 (confirmation email to Kianna, Dec 29, 2026; temporary bank hold $109.35, final charge settles at delivery). DELIVERED Dec 30, 2026, 10:24 AM ET: all 30 items arrived as ordered, no changes, unavailable items, or substitutions during the watch; the delivery email did not state the final total (card ending 2793 charged; quote was $102.81). Bought Dec 29, 2026, received Dec 30, 2026 (delivery window 10 AM to 12 PM). Estimated total $102.81 (items $92.28, tip $9.23, taxes included in the quote). For: Week B pair (Sausage Pasta + Chicken Taco Soup) plus breakfast/lunch extras and laundry, all as edited and approved by Kianna.
 
 Items, with keep-until guidance from the Dec 30 receipt date:
 - Hillshire Farm Smoked Sausage Rope 14 oz x1, $4.67, Sausage Pasta. Fridge unopened about 1 week (to about Jan 6, 2027); freeze for longer.
